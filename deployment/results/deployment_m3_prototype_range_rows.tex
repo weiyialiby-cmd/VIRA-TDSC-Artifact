@@ -1,0 +1,42 @@
+% Use inside a seven-column tabular; requires booktabs.
+\multicolumn{7}{l}{\textit{Observed deployment hours, common support}}\\
+Site & Quorum & Common/planned & Equal & Binary Hold & Graded Hold & RPTD\\
+\midrule
+SensEURCity & 2 & 666/672 & 5.077 & 5.028 & 4.846 & 5.364\\
+SensEURCity & 3 & 666/672 & 5.077 & 5.028 & 4.846 & 5.364\\
+CAIRSENSE & 2 & 1531/3024 & 3.430 & 3.247 & 2.835 & 2.771\\
+CAIRSENSE & 3 & 1531/3024 & 3.430 & 3.247 & 2.835 & 2.771\\
+\midrule
+\multicolumn{7}{l}{\textit{CAIRSENSE: 1,493 unscored of 3,024 planned hours}}\\
+\multicolumn{4}{l}{First applicable raw-data reason} & Hours & \% unscored & \% planned\\
+\multicolumn{4}{l}{No valid reference minute} & 155 & 10.38 & 5.13\\
+\multicolumn{4}{l}{Only 1--44 valid reference minutes} & 5 & 0.33 & 0.17\\
+\multicolumn{4}{l}{Fewer than two eligible device series} & 148 & 9.91 & 4.89\\
+\multicolumn{4}{l}{Exactly two eligible device series} & 2 & 0.13 & 0.07\\
+\multicolumn{4}{l}{Three to five eligible device series} & 1182 & 79.17 & 39.09\\
+\multicolumn{4}{l}{Six individually eligible, fewer than 45 joint minutes} & 1 & 0.07 & 0.03\\
+\midrule
+\multicolumn{7}{l}{\textit{Four-device drift, \(1.5\tau\), quorum 2}}\\
+Site & Common/planned seed-hours & Equal & RPTD & Beta-Rate & Binary Hold & History\\
+SensEURCity & 7126/7168 & 33.054 & 39.987 & 28.916 & 6.567 & 6.806\\
+CAIRSENSE & 10641/32256 & 12.405 & 19.568 & 10.431 & 6.521 & 6.212\\
+\midrule
+\multicolumn{7}{l}{\textit{Four-device drift, \(1.1\tau\), quorum 2}}\\
+Site & Common/planned seed-hours & Equal & RPTD & Beta-Rate & Binary Hold & History\\
+SensEURCity & 7126/7168 & 23.390 & 29.040 & 21.729 & 15.471 & 13.615\\
+CAIRSENSE & 10656/32256 & 8.376 & 14.834 & 7.643 & 6.327 & 6.013\\
+\midrule
+\multicolumn{7}{l}{\textit{History minus comparator, paired mean and 95\% Student interval}}\\
+Site & Shift & Comparator & Difference & \multicolumn{3}{l}{95\% CI}\\
+SensEURCity & \(1.5\tau\) & Equal & -26.248 & \multicolumn{3}{l}{[-26.662, -25.834]}\\
+SensEURCity & \(1.5\tau\) & RPTD & -33.181 & \multicolumn{3}{l}{[-40.860, -25.501]}\\
+SensEURCity & \(1.5\tau\) & Beta-Rate & -22.110 & \multicolumn{3}{l}{[-22.563, -21.657]}\\
+CAIRSENSE & \(1.5\tau\) & Equal & -6.193 & \multicolumn{3}{l}{[-6.518, -5.868]}\\
+CAIRSENSE & \(1.5\tau\) & RPTD & -13.356 & \multicolumn{3}{l}{[-16.786, -9.925]}\\
+CAIRSENSE & \(1.5\tau\) & Beta-Rate & -4.219 & \multicolumn{3}{l}{[-4.550, -3.887]}\\
+SensEURCity & \(1.1\tau\) & Equal & -9.775 & \multicolumn{3}{l}{[-10.345, -9.206]}\\
+SensEURCity & \(1.1\tau\) & RPTD & -15.425 & \multicolumn{3}{l}{[-20.798, -10.052]}\\
+SensEURCity & \(1.1\tau\) & Beta-Rate & -8.115 & \multicolumn{3}{l}{[-8.639, -7.591]}\\
+CAIRSENSE & \(1.1\tau\) & Equal & -2.363 & \multicolumn{3}{l}{[-2.637, -2.089]}\\
+CAIRSENSE & \(1.1\tau\) & RPTD & -8.820 & \multicolumn{3}{l}{[-11.139, -6.502]}\\
+CAIRSENSE & \(1.1\tau\) & Beta-Rate & -1.630 & \multicolumn{3}{l}{[-1.838, -1.421]}\\

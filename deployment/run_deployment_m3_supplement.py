@@ -1,4 +1,7 @@
-"""Reproduce Appendix Table 11 from verified operator-supplied hourly inputs."""
+"""Replay Appendix Table 11 from prepared station inputs using the original CLI.
+
+The default is the two prototype-range panels. Use --historical-wide for the original comparator.
+"""
 
 import argparse
 from collections import Counter
@@ -47,12 +50,21 @@ def domain_rng(site, seed, purpose):
     return random.Random(int.from_bytes(hashlib.sha256(key).digest(), "big"))
 
 
-def inject_drift(site, seed, source):
-    """Change only present targeted reports in the middle third; draw audit noise on the natural clock."""
+def offset_for(tolerance, factor):
+    """Return the physical drift offset rounded half up to the nearest hundredth."""
+    return float((Decimal(str(tolerance)) * Decimal(factor)).quantize(Decimal(".01"), rounding=ROUND_HALF_UP))
+
+
+def inject_drift(site, seed, source, *, factor="1.5", historical_clip=True):
+    """Shift present roster members in the middle third, sharing roster and noise streams across factors.
+
+    Historical runs retain their original physical cap. Prototype runs pass unbounded offers to admission.
+    The returned episodes leave the input untouched and include the noisy audit reference at every available hour.
+    """
     warmup, planned, start, stop, tau = SCHEDULES[site]
     roster = sorted(domain_rng(site, seed, "roster").sample(range(6), 4))
     noise = domain_rng(site, seed, "noise")
-    offset = float((Decimal(str(tau)) * Decimal("1.5")).quantize(Decimal(".01"), rounding=ROUND_HALF_UP))
+    offset = offset_for(tau, factor)
     episodes, draws = [], []
     for t, ep in enumerate(source["episodes"]):
         draw = noise.gauss(0, .15 * tau)
@@ -60,13 +72,14 @@ def inject_drift(site, seed, source):
         if start <= t - warmup < stop:
             for i in roster:
                 if reports[i] is not None:
-                    reports[i] = min(1000., max(0., reports[i] + offset))
+                    shifted = reports[i] + offset
+                    reports[i] = min(1000., max(0., shifted)) if historical_clip else shifted
         anchor = ep["anchor"]
         if anchor is not None:
             anchor = min(1000., max(0., round(anchor + draw, 2)))
         episodes.append(dict(ep, reports=reports, anchor=anchor))
         draws.append(draw)
-    check(len(episodes) == warmup + planned and offset in (55.13, 25.65), "Drift schedule mismatch")
+    check(len(episodes) == warmup + planned, "Drift schedule mismatch")
     return dict(source, episodes=episodes), roster, draws
 
 
@@ -103,6 +116,18 @@ def locked_release(name, states, t, prepared, episode, config, synthetic):
     return output, receipts
 
 
+def policy_banks(methods):
+    """Create independent six-device state banks for the indicated audit policies."""
+    banks = {"Equal": []}
+    for name in methods:
+        if name == "BetaRate":
+            banks[name] = [BetaRate() for _ in range(6)]
+        elif name not in ("Equal", "RPTD"):
+            policy = "BinaryHistory" if name == "History" else name
+            banks[name] = [feedback.FeedbackState(feedback.METHODS[policy]) for _ in range(6)]
+    return banks
+
+
 def run_regime(site, index, seed, source, truth, roster, draws, quorum):
     """Run all methods in natural time; use withheld site truth only for the common-support score."""
     synthetic = draws is not None
@@ -118,13 +143,7 @@ def run_regime(site, index, seed, source, truth, roster, draws, quorum):
           "Native configuration changed")
     prepared = transfer.prepared_hours(source["episodes"], config, source["task"])
     adapter = QuorumRptd(quorum)
-    banks = {"Equal": []}
-    for name in methods:
-        if name == "BetaRate":
-            banks[name] = [BetaRate() for _ in range(6)]
-        elif name not in ("Equal", "RPTD"):
-            policy = "BinaryHistory" if name == "History" else name
-            banks[name] = [feedback.FeedbackState(feedback.METHODS[policy]) for _ in range(6)]
+    banks = policy_banks(methods)
     errors = {name: [] for name in methods}
     audit_counts, publication_counts = Counter(), Counter()
     undefined_hours = 0
@@ -163,8 +182,8 @@ def run_regime(site, index, seed, source, truth, roster, draws, quorum):
                 **{f"published_{m}": publication_counts[m] for m in methods})
 
 
-def latex_rows(summary):
-    """Create seven-column booktabs rows; the phase-one file allocates no float, caption or label."""
+def observed_coverage_rows(summary):
+    """Render the observed quorum scores and CAIRSENSE exclusions shared by both table versions."""
     lines = [r"% Use inside a seven-column tabular; requires booktabs.",
              r"\multicolumn{7}{l}{\textit{Observed deployment hours, common support}}\\",
              r"Site & Quorum & Common/planned & Equal & Binary Hold & Graded Hold & RPTD\\", r"\midrule"]
@@ -178,6 +197,12 @@ def latex_rows(summary):
         label = CAUSES[row["reason"]]
         lines.append(r"\multicolumn{4}{l}{" + label + "} & " +
                      f"{row['hours']} & {row['pct_excluded']:.2f} & {row['pct_planned']:.2f}" + r"\\")
+    return lines
+
+
+def latex_rows(summary):
+    """Render the observed and coverage sections followed by the original wide-range drift results."""
+    lines = observed_coverage_rows(summary)
     lines.extend([r"\midrule", r"\multicolumn{7}{l}{\textit{Injected four-device drift on real noise and missingness, quorum 2}}\\",
                   r"Site & Common/window & Equal & RPTD & Beta-Rate & Binary Hold & History\\"])
     for row in summary["metrics"]:
@@ -268,13 +293,28 @@ def summarize(seed_rows, causes, originals, m3_archive):
 
 
 def main():
-    """Read verified two-site inputs and emit the Appendix Table 11 summary or LaTeX rows."""
+    """Preserve the existing output arguments and select the current table or the historical comparator."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepared-dir', type=Path, required=True)
     parser.add_argument('--jobs', type=int, default=1, choices=range(1, 9))
     parser.add_argument('--output', type=Path, help='new JSON file; omit for stdout')
     parser.add_argument('--tex-output', type=Path, help='new LaTeX table rows')
+    parser.add_argument('--historical-wide', action='store_true', help='reproduce the original wide-range 1.5-tolerance comparator')
     args = parser.parse_args()
+    outputs = [p.resolve() for p in (args.output, args.tex_output) if p is not None]
+    if len(set(outputs)) != len(outputs) or any(p.exists() for p in outputs):
+        parser.error('--output and --tex-output must be distinct new files')
+    if not args.historical_wide:
+        # Import only for this CLI branch: both runners share the native M3 protocol functions above.
+        import run_deployment_m3_prototype_range as prototype
+        table4 = read_json(HERE / 'results/deployment_range_seed_metrics.json')
+        seeds = prototype.replay_from_prepared(args.prepared_dir, args.jobs, table4)
+        summary = prototype.summarize(seeds, table4, read_json(HERE / 'results/m3_archived_summary.json'))
+        write_result(summary, args.output)
+        if args.tex_output is not None:
+            with args.tex_output.open('x', encoding='utf-8', newline='\n') as stream:
+                stream.write(prototype.latex_rows(summary))
+        return
     verify_prepared_directory(args.prepared_dir, SITES, quality=True)
     originals = read_json(HERE / 'results/deployment_range_seed_metrics.json')['sites']
     m3_archive = read_json(HERE / 'results/m3_archived_summary.json')

@@ -72,6 +72,7 @@ For a whole-file checksum, run `Get-FileHash -Algorithm SHA256 <file>` in PowerS
 python -B deployment/verify_deployment_results.py
 python -B deployment/prepare_inputs.py --raw-dir ../vira-data/raw --prepared-dir ../vira-data/prepared
 python -B deployment/check_deployment_range_alignment.py --prepared-dir ../vira-data/prepared --output ../vira-data/observed-replay.json
+python -B deployment/run_deployment_m3_prototype_range.py --prepared-dir ../vira-data/prepared --output-dir outputs/m3-from-hours
 ```
 
 ## Manuscript result index
@@ -84,7 +85,7 @@ python -B deployment/check_deployment_range_alignment.py --prepared-dir ../vira-
 | Table 7 | Protected sessions and single-report profiles in [crypto](crypto/REPRODUCTION.md) |
 | Appendix Table 9 | Post-lock P–A socket coordination and Two-share comparison in [crypto](crypto/REPRODUCTION.md) |
 | Appendix Table 10 | EPA NC publication thresholds and matched hours in [deployment](deployment/README.md) |
-| Appendix Table 11 | Development-site quorums and M3 semi-synthetic drift in [deployment](deployment/README.md) |
+| Appendix Table 11 | Observed quorums and four-device M3 drift at SensEURCity and CAIRSENSE. Both drift offsets (1.5τ and 1.1τ) use prototype admission on the encoded interval [0, 10000]. [Replay and archived results](deployment/README.md#appendix-table-11) |
 | Appendix Table 12 | Fixed and tuned six-worker policy controls in [simulations](simulations/README.md) |
 | Appendix Table 13 | Audit-capacity replay in [simulations](simulations/README.md) |
 | Appendix Table 14 | Common-drift paired intervals in [simulations](simulations/README.md) |

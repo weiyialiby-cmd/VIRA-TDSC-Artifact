@@ -8,7 +8,7 @@ The Python 3.12 standard library is sufficient for this directory. Run the follo
 python -B deployment/verify_deployment_results.py
 ```
 
-This command recalculates reported values and seed-paired intervals from the aggregate CSV and JSON in [results/](results/), then checks the displayed rows for Table 4 and Appendix Tables 10 and 11. Add `--output-dir ../vira-data/verified-rows` to write fresh LaTeX rows into a new directory. The original wider-range comparisons are retained in `deployment_audit_seed_mae.csv` and `deployment_range_seed_metrics.json`.
+This command recalculates reported values and seed-paired intervals from the released per-seed records, then checks the JSON summary and displayed rows for the two prototype M3 panels alongside Table 4 and Appendix Table 10. Add `--output-dir ../vira-data/verified-rows` to write the verified LaTeX rows to a new directory. The original field comparisons remain available in [results/](results/).
 
 ## Obtain the provider files
 
@@ -30,10 +30,31 @@ The preparation script automatically compares SHA-256 digests and byte lengths w
 python -B deployment/prepare_inputs.py --raw-dir ../vira-data/raw --prepared-dir ../vira-data/prepared
 python -B deployment/check_deployment_range_alignment.py --prepared-dir ../vira-data/prepared --output ../vira-data/observed-replay.json
 python -B deployment/replay_epa_holds.py --prepared-dir ../vira-data/prepared --output ../vira-data/epa-quorum.json
-python -B deployment/run_deployment_m3_supplement.py --prepared-dir ../vira-data/prepared --output ../vira-data/m3-replay.json --tex-output ../vira-data/m3-replay.tex
 ```
 
 - `prepare_inputs.py` reproduces the hourly alignment and calibration with the frozen coverage and quality rules. SensEURCity preparation streams all six selected members and may take several minutes. Pass `--site senseurcity`, `--site cairsense` or `--site epa_nc` to prepare one site at a time. Each site is written after both source and prepared digests verify.
 - `check_deployment_range_alignment.py` computes Table 4 at the prototype's integer admission interval `[0, 10000]` with `Q_y = 100` (0–100.00 µg/m³) and computes the deltas from the wider historical replay. It rejects reports outside the interval before applying the hourly quorum. It reports counts, support, publication rates, means and paired intervals. It accepts the same `--site` selectors as preparation.
-- `replay_epa_holds.py` reproduces the EPA NC quorum rows in Appendix Table 10. `run_deployment_m3_supplement.py` reproduces Appendix Table 11, covering the two development sites and the semisynthetic drift windows. M3's observed rows use prototype admission and the injected-drift analysis uses the wider offline range of 0–1000 µg/m³. Graded Hold is numerical replay; the live protocol implements binary feedback.
-- Each `--output` path must be a new file. Omitting it writes aggregate JSON to standard output. The optional M3 `--jobs` flag selects 1 to 8 local worker processes. Replays verify their prepared input digests and compare recomputed results with the archived evidence.
+- `replay_epa_holds.py` reproduces the EPA NC quorum rows in Appendix Table 10. Graded Hold runs in the numerical replay. The live protocol implements binary feedback.
+- Each `--output` path must be a new file. Omitting it writes aggregate JSON to standard output.
+
+## Appendix Table 11
+
+The observed quorum rows and both four-device drift panels use the prototype's closed encoded interval [0, 10000], equivalent to 0–100.00 µg/m³ at a reading scale of 100. Each present target report receives its full shift before encoding. Admission rejects out-of-range codes before the quorum and lock. The drift replay releases when at least two of the six devices have admitted reports and audits up to two devices every fourth natural hour. Each audited policy selects from its own lock. RPTD sees only admitted reports.
+
+| Development site | Evaluation hours with drift (zero based, inclusive) | 1.5τ offset | 1.1τ offset | Common scored seed-hours at 1.5τ / 1.1τ |
+|---|---:|---:|---:|---:|
+| SensEURCity | 224–447 | +55.13 µg/m³ | +40.43 µg/m³ | 7,126 / 7,126 of 7,168 |
+| CAIRSENSE | 1008–2015 | +25.65 µg/m³ | +18.81 µg/m³ | 10,641 / 10,656 of 32,256 |
+
+Both shifts use the same four devices and Gaussian noise draws within each of the 32 original seeds per site. The audit reference uses σ = 0.15τ and the original M3 rounding and clipping to [0, 1000] µg/m³. The unrounded station reference scores releases. Each seed contributes one MAE per method on hours shared by all five methods. The paired comparisons subtract Equal, RPTD or Beta-Rate MAE from History MAE within each seed and use a two-sided 95% Student interval with 31 degrees of freedom. EPA NC has three device slots.
+
+Regenerate the summary and complete seven-column LaTeX rows from the bundled seed evidence with Python 3.12. The full replay reads the two verified station directories produced by the preparation step above. Supply a new output directory for each command. Omitting `--output-dir` prints the UTF-8 summary JSON to standard output.
+
+```sh
+python -B deployment/run_deployment_m3_prototype_range.py --output-dir outputs/m3-from-seeds
+python -B deployment/run_deployment_m3_prototype_range.py --prepared-dir ../vira-data/prepared --jobs 4 --output-dir outputs/m3-from-hours
+```
+
+The [summary JSON](results/deployment_m3_prototype_range_summary.json) reports admission counts, release support, audit selections and failures by group and policy, reference extrema, MAEs and paired intervals. In the [table rows](results/deployment_m3_prototype_range_rows.tex), the observed quorum and missingness sections use the archived deployment evidence. Both commands reproduce the new drift sections. The [128 per-seed records](results/deployment_m3_prototype_range_seeds.json.gz) support offline verification and contain aggregate measurements only.
+
+The existing `run_deployment_m3_supplement.py` command also produces the two prototype panels with its `--output` and `--tex-output` options. Add `--historical-wide` to reproduce the original 1.5τ comparison at [0, 100000] encoded. Its archived rows are `results/deployment_m3_rows.tex`.

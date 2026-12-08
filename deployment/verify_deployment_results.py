@@ -9,7 +9,8 @@ import statistics
 from check_deployment_range_alignment import HERE, METHODS, SITES
 from native.data import read_json
 from native.vira_cloud.statistics import independent_interval, paired, student_critical
-from run_deployment_m3_supplement import COMPARATORS, OBSERVED, latex_rows
+from run_deployment_m3_supplement import COMPARATORS, latex_rows
+import run_deployment_m3_prototype_range as prototype_m3
 
 RESULTS = HERE / 'results'
 SITE_LABELS = dict(senseurcity='SensEURCity', cairsense='CAIRSENSE', epa_nc='EPA NC')
@@ -84,19 +85,13 @@ def checked_epa():
 
 
 def checked_m3(archive):
-    """Regenerate observed quorum rows and check the six archived drift intervals."""
+    """Verify the historical wide-range comparator and its original six paired intervals."""
     historical = read_json(RESULTS / 'm3_archived_summary.json')
     with (RESULTS / 'deployment_m3_pairs.csv').open(newline='', encoding='utf-8') as stream:
         pair_rows = list(csv.DictReader(stream))
-    merged = []
+    merged = prototype_m3.observed_metrics(archive)
     for site in ('senseurcity', 'cairsense'):
         record = archive['sites'][site]
-        for quorum in (2, 3):
-            planned = SITES[site][1]
-            profile = record['prototype']
-            means = {**profile['mae'], 'RPTD': profile['mae']['RPTD1000']}
-            merged.append(dict(site=site, regime='observed', quorum=quorum, window_hours=planned,
-                               common_hours=profile['common_hours'], mae={key: means[key] for key in OBSERVED}))
         separate = next(row for row in historical['metrics'] if row['site'] == site and row['regime'] == 'drift')
         merged.append(separate)
         for comparator in COMPARATORS:
@@ -119,15 +114,41 @@ def checked_m3(archive):
     return latex_rows({**historical, 'metrics': merged})
 
 
+def check_summary_values(expected, actual, field='M3 summary'):
+    """Require the same field types, keys, sequence order and values, allowing roundoff in floats."""
+    check(type(actual) is type(expected), f'{field}: type differs')
+    if isinstance(expected, dict):
+        check(actual.keys() == expected.keys(), f'{field}: fields differ')
+        for key in expected:
+            check_summary_values(expected[key], actual[key], f'{field}/{key}')
+    elif isinstance(expected, list):
+        check(len(actual) == len(expected), f'{field}: length differs')
+        for index, (left, right) in enumerate(zip(expected, actual, strict=True)):
+            check_summary_values(left, right, f'{field}/{index}')
+    else:
+        check(same_number(actual, expected) if isinstance(expected, float) else actual == expected,
+              f'{field}: value differs')
+
+
+def checked_prototype_m3(table4):
+    """Rebuild the two prototype drift panels from all 128 seed records and verify the public summary."""
+    expected = read_json(RESULTS / (prototype_m3.BASENAME + '_summary.json'))
+    seed_rows = prototype_m3.load_seed_archive()
+    summary = prototype_m3.summarize(seed_rows, table4, read_json(RESULTS / 'm3_archived_summary.json'))
+    check_summary_values(expected, summary)
+    return prototype_m3.latex_rows(summary)
+
+
 def main():
-    """Check each shipped row against its independently regenerated display value."""
+    """Verify all released field tables, including both prototype drift panels and the historical comparator."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, help='new directory for verified LaTeX rows')
     args = parser.parse_args()
     archive = read_json(RESULTS / 'deployment_range_seed_metrics.json')
     rows = {'deployment_table_rows.tex': checked_table4(archive),
             'epa_quorum_table_rows.tex': checked_epa(),
-            'deployment_m3_rows.tex': checked_m3(archive)}
+            'deployment_m3_rows.tex': checked_m3(archive),
+            prototype_m3.BASENAME + '_rows.tex': checked_prototype_m3(archive)}
     for name, regenerated in rows.items():
         check(regenerated.splitlines() == (RESULTS / name).read_text(encoding='utf-8').splitlines(),
               f'Published rows differ from the verified values: {name}')
@@ -136,7 +157,8 @@ def main():
         for name, regenerated in rows.items():
             with (args.output_dir / name).open('x', encoding='utf-8', newline='\n') as stream:
                 stream.write(regenerated)
-    print('Table 4, Appendix Tables 10 and 11: aggregate score, pairing and displayed-value checks passed.')
+    print('Table 4 and Appendix Tables 10 and 11 passed, including both prototype M3 drift panels, '
+          '12 paired intervals and the historical comparator.')
 
 
 if __name__ == '__main__':

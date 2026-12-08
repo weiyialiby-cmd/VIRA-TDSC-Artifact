@@ -1,0 +1,739 @@
+{
+  "design": {
+    "physical_unit": "µg/m³",
+    "encoded_interval": [
+      0,
+      10000
+    ],
+    "q_y": 100,
+    "quorum": 2,
+    "workers": 6,
+    "shifted_workers": 4,
+    "factors": [
+      "1.5",
+      "1.1"
+    ],
+    "sites": {
+      "senseurcity": {
+        "warmup_hours": 336,
+        "evaluation_hours": 672,
+        "drift_window": [
+          224,
+          448
+        ],
+        "tolerance": 36.75,
+        "noise_sd": 5.5125,
+        "offset_by_factor": {
+          "1.5": 55.13,
+          "1.1": 40.43
+        }
+      },
+      "cairsense": {
+        "warmup_hours": 0,
+        "evaluation_hours": 3024,
+        "drift_window": [
+          1008,
+          2016
+        ],
+        "tolerance": 17.1,
+        "noise_sd": 2.565,
+        "offset_by_factor": {
+          "1.5": 25.65,
+          "1.1": 18.81
+        }
+      }
+    },
+    "audit_period_hours": 4,
+    "audit_capacity": 2,
+    "noise_sd_in_tau": 0.15,
+    "seeds_per_site": 32,
+    "historical_encoded_interval": [
+      0,
+      100000
+    ],
+    "drift_window_stop_exclusive": true,
+    "confidence_level": 0.95,
+    "degrees_of_freedom": 31,
+    "t_critical": 2.0395134463964064,
+    "contrast": "History MAE minus comparator MAE, paired by seed on common drift hours"
+  },
+  "observed_metrics": [
+    {
+      "site": "senseurcity",
+      "regime": "observed",
+      "quorum": 2,
+      "window_hours": 672,
+      "common_hours": 666,
+      "mae": {
+        "Equal": 5.076773095204847,
+        "BinaryHold": 5.028090586892079,
+        "GradedHold": 4.845765127523678,
+        "RPTD": 5.364120052405573
+      }
+    },
+    {
+      "site": "senseurcity",
+      "regime": "observed",
+      "quorum": 3,
+      "window_hours": 672,
+      "common_hours": 666,
+      "mae": {
+        "Equal": 5.076773095204847,
+        "BinaryHold": 5.028090586892079,
+        "GradedHold": 4.845765127523678,
+        "RPTD": 5.364120052405573
+      }
+    },
+    {
+      "site": "cairsense",
+      "regime": "observed",
+      "quorum": 2,
+      "window_hours": 3024,
+      "common_hours": 1531,
+      "mae": {
+        "Equal": 3.4301752570860327,
+        "BinaryHold": 3.247358274529153,
+        "GradedHold": 2.83484970222375,
+        "RPTD": 2.770846871961766
+      }
+    },
+    {
+      "site": "cairsense",
+      "regime": "observed",
+      "quorum": 3,
+      "window_hours": 3024,
+      "common_hours": 1531,
+      "mae": {
+        "Equal": 3.4301752570860327,
+        "BinaryHold": 3.247358274529153,
+        "GradedHold": 2.83484970222375,
+        "RPTD": 2.770846871961766
+      }
+    }
+  ],
+  "cairsense_losses": {
+    "planned": 3024,
+    "scored": 1531,
+    "excluded": 1493,
+    "rptd_only_at_table3_input": 0,
+    "categories": [
+      {
+        "reason": "no_reference_minutes",
+        "hours": 155,
+        "pct_excluded": 10.381781647689216,
+        "pct_planned": 5.125661375661376
+      },
+      {
+        "reason": "reference_1_44",
+        "hours": 5,
+        "pct_excluded": 0.33489618218352313,
+        "pct_planned": 0.16534391534391535
+      },
+      {
+        "reason": "fewer_than_two",
+        "hours": 148,
+        "pct_excluded": 9.912926992632284,
+        "pct_planned": 4.894179894179894
+      },
+      {
+        "reason": "exactly_two",
+        "hours": 2,
+        "pct_excluded": 0.13395847287340926,
+        "pct_planned": 0.06613756613756613
+      },
+      {
+        "reason": "three_to_five",
+        "hours": 1182,
+        "pct_excluded": 79.16945746818486,
+        "pct_planned": 39.08730158730159
+      },
+      {
+        "reason": "six_without_overlap",
+        "hours": 1,
+        "pct_excluded": 0.06697923643670463,
+        "pct_planned": 0.03306878306878307
+      }
+    ]
+  },
+  "site_results": [
+    {
+      "site": "senseurcity",
+      "factor": "1.5",
+      "offset": 55.13,
+      "total_drift_seed_hours": 7168,
+      "original_common_hours": 223,
+      "window_hours": 224,
+      "submitted": {
+        "drifting": 28544,
+        "unshifted": 14272
+      },
+      "rejected": {
+        "drifting": 289,
+        "unshifted": 27
+      },
+      "common_seed_hours": 7126,
+      "common_hours_per_seed_histogram": {
+        "222": 10,
+        "223": 22
+      },
+      "published_seed_hours": {
+        "Equal": 7126,
+        "RPTD": 7126,
+        "BetaRate": 7126,
+        "BinaryHold": 7126,
+        "History": 7126
+      },
+      "preexisting_quorum_gap_seed_hours": 32,
+      "admission_quorum_loss_seed_hours": 10,
+      "affected_seed_count": 10,
+      "quorum_loss_evaluation_hour_to_seed_count": {
+        "388": 10
+      },
+      "rptd_undefined_seed_hours": 0,
+      "references": {
+        "drift": {
+          "original_distinct_hours": 223,
+          "original_above_100": 0,
+          "original_range": [
+            1.9416666666666667,
+            43.24333333333333
+          ],
+          "noisy_seed_hours": 7136,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            54.85
+          ],
+          "before_lower_clip_negative": 737,
+          "before_upper_clip_above_100": 0
+        },
+        "full": {
+          "original_distinct_hours": 1002,
+          "original_above_100": 0,
+          "original_range": [
+            1.8516666666666666,
+            43.24333333333333
+          ],
+          "noisy_seed_hours": 32064,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            54.85
+          ],
+          "before_lower_clip_negative": 2633,
+          "before_upper_clip_above_100": 0
+        }
+      },
+      "audited": {
+        "Equal": {
+          "drifting": {
+            "selected": 2341,
+            "failed": 2279
+          },
+          "unshifted": {
+            "selected": 1223,
+            "failed": 3
+          }
+        },
+        "RPTD": {
+          "drifting": {
+            "selected": 0,
+            "failed": 0
+          },
+          "unshifted": {
+            "selected": 0,
+            "failed": 0
+          }
+        },
+        "BetaRate": {
+          "drifting": {
+            "selected": 2363,
+            "failed": 2291
+          },
+          "unshifted": {
+            "selected": 1201,
+            "failed": 2
+          }
+        },
+        "BinaryHold": {
+          "drifting": {
+            "selected": 2328,
+            "failed": 2255
+          },
+          "unshifted": {
+            "selected": 1236,
+            "failed": 2
+          }
+        },
+        "History": {
+          "drifting": {
+            "selected": 2319,
+            "failed": 2251
+          },
+          "unshifted": {
+            "selected": 1245,
+            "failed": 2
+          }
+        }
+      },
+      "mae": {
+        "Equal": 33.05410231859332,
+        "RPTD": 39.98657579664315,
+        "BetaRate": 28.915571405899893,
+        "BinaryHold": 6.566879888052499,
+        "History": 6.805924692231288
+      },
+      "paired": {
+        "Equal": {
+          "difference": -26.248177626362036,
+          "lower": -26.66191990517534,
+          "upper": -25.834435347548734
+        },
+        "RPTD": {
+          "difference": -33.180651104411865,
+          "lower": -40.86040705119847,
+          "upper": -25.50089515762526
+        },
+        "BetaRate": {
+          "difference": -22.109646713668607,
+          "lower": -22.5626532964399,
+          "upper": -21.656640130897312
+        }
+      }
+    },
+    {
+      "site": "cairsense",
+      "factor": "1.5",
+      "offset": 25.65,
+      "total_drift_seed_hours": 32256,
+      "original_common_hours": 333,
+      "window_hours": 1008,
+      "submitted": {
+        "drifting": 42624,
+        "unshifted": 21312
+      },
+      "rejected": {
+        "drifting": 540,
+        "unshifted": 60
+      },
+      "common_seed_hours": 10641,
+      "common_hours_per_seed_histogram": {
+        "330": 5,
+        "333": 27
+      },
+      "published_seed_hours": {
+        "Equal": 10641,
+        "RPTD": 10641,
+        "BetaRate": 10641,
+        "BinaryHold": 10641,
+        "History": 10641
+      },
+      "preexisting_quorum_gap_seed_hours": 21600,
+      "admission_quorum_loss_seed_hours": 15,
+      "affected_seed_count": 5,
+      "quorum_loss_evaluation_hour_to_seed_count": {
+        "1993": 5,
+        "1994": 5,
+        "1995": 5
+      },
+      "rptd_undefined_seed_hours": 0,
+      "references": {
+        "drift": {
+          "original_distinct_hours": 333,
+          "original_above_100": 0,
+          "original_range": [
+            2.625,
+            42.685
+          ],
+          "noisy_seed_hours": 10656,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            48.81
+          ],
+          "before_lower_clip_negative": 133,
+          "before_upper_clip_above_100": 0
+        },
+        "full": {
+          "original_distinct_hours": 1531,
+          "original_above_100": 0,
+          "original_range": [
+            0.7483333333333333,
+            42.685
+          ],
+          "noisy_seed_hours": 48992,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            48.81
+          ],
+          "before_lower_clip_negative": 2139,
+          "before_upper_clip_above_100": 0
+        }
+      },
+      "audited": {
+        "Equal": {
+          "drifting": {
+            "selected": 3456,
+            "failed": 2347
+          },
+          "unshifted": {
+            "selected": 1856,
+            "failed": 284
+          }
+        },
+        "RPTD": {
+          "drifting": {
+            "selected": 0,
+            "failed": 0
+          },
+          "unshifted": {
+            "selected": 0,
+            "failed": 0
+          }
+        },
+        "BetaRate": {
+          "drifting": {
+            "selected": 3552,
+            "failed": 2416
+          },
+          "unshifted": {
+            "selected": 1760,
+            "failed": 272
+          }
+        },
+        "BinaryHold": {
+          "drifting": {
+            "selected": 3518,
+            "failed": 2370
+          },
+          "unshifted": {
+            "selected": 1794,
+            "failed": 296
+          }
+        },
+        "History": {
+          "drifting": {
+            "selected": 3527,
+            "failed": 2394
+          },
+          "unshifted": {
+            "selected": 1785,
+            "failed": 307
+          }
+        }
+      },
+      "mae": {
+        "Equal": 12.405043378577762,
+        "RPTD": 19.56796001524116,
+        "BetaRate": 10.430682127275658,
+        "BinaryHold": 6.521435640385442,
+        "History": 6.212174289068081
+      },
+      "paired": {
+        "Equal": {
+          "difference": -6.192869089509681,
+          "lower": -6.517619706475824,
+          "upper": -5.8681184725435385
+        },
+        "RPTD": {
+          "difference": -13.355785726173078,
+          "lower": -16.7861067923293,
+          "upper": -9.925464660016859
+        },
+        "BetaRate": {
+          "difference": -4.218507838207576,
+          "lower": -4.549708689704362,
+          "upper": -3.88730698671079
+        }
+      }
+    },
+    {
+      "site": "senseurcity",
+      "factor": "1.1",
+      "offset": 40.43,
+      "total_drift_seed_hours": 7168,
+      "original_common_hours": 223,
+      "window_hours": 224,
+      "submitted": {
+        "drifting": 28544,
+        "unshifted": 14272
+      },
+      "rejected": {
+        "drifting": 198,
+        "unshifted": 27
+      },
+      "common_seed_hours": 7126,
+      "common_hours_per_seed_histogram": {
+        "222": 10,
+        "223": 22
+      },
+      "published_seed_hours": {
+        "Equal": 7126,
+        "RPTD": 7126,
+        "BetaRate": 7126,
+        "BinaryHold": 7126,
+        "History": 7126
+      },
+      "preexisting_quorum_gap_seed_hours": 32,
+      "admission_quorum_loss_seed_hours": 10,
+      "affected_seed_count": 10,
+      "quorum_loss_evaluation_hour_to_seed_count": {
+        "388": 10
+      },
+      "rptd_undefined_seed_hours": 0,
+      "references": {
+        "drift": {
+          "original_distinct_hours": 223,
+          "original_above_100": 0,
+          "original_range": [
+            1.9416666666666667,
+            43.24333333333333
+          ],
+          "noisy_seed_hours": 7136,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            54.85
+          ],
+          "before_lower_clip_negative": 737,
+          "before_upper_clip_above_100": 0
+        },
+        "full": {
+          "original_distinct_hours": 1002,
+          "original_above_100": 0,
+          "original_range": [
+            1.8516666666666666,
+            43.24333333333333
+          ],
+          "noisy_seed_hours": 32064,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            54.85
+          ],
+          "before_lower_clip_negative": 2633,
+          "before_upper_clip_above_100": 0
+        }
+      },
+      "audited": {
+        "Equal": {
+          "drifting": {
+            "selected": 2382,
+            "failed": 1241
+          },
+          "unshifted": {
+            "selected": 1182,
+            "failed": 3
+          }
+        },
+        "RPTD": {
+          "drifting": {
+            "selected": 0,
+            "failed": 0
+          },
+          "unshifted": {
+            "selected": 0,
+            "failed": 0
+          }
+        },
+        "BetaRate": {
+          "drifting": {
+            "selected": 2393,
+            "failed": 1259
+          },
+          "unshifted": {
+            "selected": 1171,
+            "failed": 3
+          }
+        },
+        "BinaryHold": {
+          "drifting": {
+            "selected": 2308,
+            "failed": 1200
+          },
+          "unshifted": {
+            "selected": 1256,
+            "failed": 3
+          }
+        },
+        "History": {
+          "drifting": {
+            "selected": 2377,
+            "failed": 1225
+          },
+          "unshifted": {
+            "selected": 1187,
+            "failed": 3
+          }
+        }
+      },
+      "mae": {
+        "Equal": 23.389961513796095,
+        "RPTD": 29.039917243656525,
+        "BetaRate": 21.72938341364654,
+        "BinaryHold": 15.470505513049016,
+        "History": 13.614565570792667
+      },
+      "paired": {
+        "Equal": {
+          "difference": -9.77539594300343,
+          "lower": -10.344628888055377,
+          "upper": -9.206162997951482
+        },
+        "RPTD": {
+          "difference": -15.425351672863858,
+          "lower": -20.798417288140534,
+          "upper": -10.052286057587182
+        },
+        "BetaRate": {
+          "difference": -8.114817842853874,
+          "lower": -8.63907598514469,
+          "upper": -7.590559700563058
+        }
+      }
+    },
+    {
+      "site": "cairsense",
+      "factor": "1.1",
+      "offset": 18.81,
+      "total_drift_seed_hours": 32256,
+      "original_common_hours": 333,
+      "window_hours": 1008,
+      "submitted": {
+        "drifting": 42624,
+        "unshifted": 21312
+      },
+      "rejected": {
+        "drifting": 422,
+        "unshifted": 60
+      },
+      "common_seed_hours": 10656,
+      "common_hours_per_seed_histogram": {
+        "333": 32
+      },
+      "published_seed_hours": {
+        "Equal": 10656,
+        "RPTD": 10656,
+        "BetaRate": 10656,
+        "BinaryHold": 10656,
+        "History": 10656
+      },
+      "preexisting_quorum_gap_seed_hours": 21600,
+      "admission_quorum_loss_seed_hours": 0,
+      "affected_seed_count": 0,
+      "quorum_loss_evaluation_hour_to_seed_count": {},
+      "rptd_undefined_seed_hours": 0,
+      "references": {
+        "drift": {
+          "original_distinct_hours": 333,
+          "original_above_100": 0,
+          "original_range": [
+            2.625,
+            42.685
+          ],
+          "noisy_seed_hours": 10656,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            48.81
+          ],
+          "before_lower_clip_negative": 133,
+          "before_upper_clip_above_100": 0
+        },
+        "full": {
+          "original_distinct_hours": 1531,
+          "original_above_100": 0,
+          "original_range": [
+            0.7483333333333333,
+            42.685
+          ],
+          "noisy_seed_hours": 48992,
+          "noisy_above_100": 0,
+          "noisy_range": [
+            0.0,
+            48.81
+          ],
+          "before_lower_clip_negative": 2139,
+          "before_upper_clip_above_100": 0
+        }
+      },
+      "audited": {
+        "Equal": {
+          "drifting": {
+            "selected": 3530,
+            "failed": 1339
+          },
+          "unshifted": {
+            "selected": 1782,
+            "failed": 277
+          }
+        },
+        "RPTD": {
+          "drifting": {
+            "selected": 0,
+            "failed": 0
+          },
+          "unshifted": {
+            "selected": 0,
+            "failed": 0
+          }
+        },
+        "BetaRate": {
+          "drifting": {
+            "selected": 3526,
+            "failed": 1377
+          },
+          "unshifted": {
+            "selected": 1786,
+            "failed": 301
+          }
+        },
+        "BinaryHold": {
+          "drifting": {
+            "selected": 3517,
+            "failed": 1338
+          },
+          "unshifted": {
+            "selected": 1795,
+            "failed": 290
+          }
+        },
+        "History": {
+          "drifting": {
+            "selected": 3548,
+            "failed": 1355
+          },
+          "unshifted": {
+            "selected": 1764,
+            "failed": 311
+          }
+        }
+      },
+      "mae": {
+        "Equal": 8.37643741449194,
+        "RPTD": 14.833838352507517,
+        "BetaRate": 7.643009752475609,
+        "BinaryHold": 6.326934846839149,
+        "History": 6.0133600609550735
+      },
+      "paired": {
+        "Equal": {
+          "difference": -2.3630773535368665,
+          "lower": -2.636922167949477,
+          "upper": -2.089232539124256
+        },
+        "RPTD": {
+          "difference": -8.820478291552442,
+          "lower": -11.138510316088606,
+          "upper": -6.502446267016278
+        },
+        "BetaRate": {
+          "difference": -1.6296496915205358,
+          "lower": -1.8383828314390707,
+          "upper": -1.420916551602001
+        }
+      }
+    }
+  ]
+}
