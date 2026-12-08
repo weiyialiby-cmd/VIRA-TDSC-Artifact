@@ -1,0 +1,4542 @@
+{
+  "qy": 100,
+  "original_encoded_interval": [
+    0,
+    100000
+  ],
+  "prototype_encoded_interval": [
+    0,
+    10000
+  ],
+  "pair_critical_df": 31,
+  "critical": 2.0395134463964064,
+  "evaluation_reports_before_admission": {
+    "senseurcity": 3996,
+    "cairsense": 9186,
+    "epa_nc": 6022
+  },
+  "total_evaluation_reports_before_admission": 19204,
+  "sites": {
+    "senseurcity": {
+      "audits": {
+        "original": {
+          "Equal": {
+            "334": 32
+          },
+          "BinaryHold": {
+            "334": 32
+          },
+          "GradedHold": {
+            "334": 32
+          }
+        },
+        "prototype": {
+          "Equal": {
+            "334": 32
+          },
+          "BinaryHold": {
+            "334": 32
+          },
+          "GradedHold": {
+            "334": 32
+          }
+        }
+      },
+      "seeds": [
+        {
+          "index": 0,
+          "seed": "c385334f05a66700cfca1583",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.137746568678321,
+              "GradedHold": 5.0236839580794515,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.940379176032978,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 1,
+          "seed": "ea144411304b38284565d2b7",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.134690814904745,
+              "GradedHold": 4.995283113365682,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.07416598314229,
+              "GradedHold": 4.934553492801775,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 2,
+          "seed": "c1545f8efdc2471ebc1e14f4",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.053838807983552,
+              "GradedHold": 4.935468258771783,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.9933180064527285,
+              "GradedHold": 4.792217233612467,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 3,
+          "seed": "382d24e872a802e3a3086362",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.105794010159971,
+              "GradedHold": 4.88846007684958,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.003298011209961,
+              "GradedHold": 4.813161136837892,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 4,
+          "seed": "e49c609a2391594398debd26",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.111909419648103,
+              "GradedHold": 4.963932087315271,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.0515794857538125,
+              "GradedHold": 4.8903242193941105,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 5,
+          "seed": "a74c37bbe9ecc56ea0b14398",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.074656523187285,
+              "GradedHold": 4.793796347242637,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.9933180064527285,
+              "GradedHold": 4.723742181088953,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 6,
+          "seed": "eb4d90943f189487f441d601",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.041599515012807,
+              "GradedHold": 4.883205573285501,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.981144892744962,
+              "GradedHold": 4.795210451598089,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 7,
+          "seed": "35aae3ad4542c27798f97208",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.138973860326405,
+              "GradedHold": 4.902684233320621,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.830634555216998,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 8,
+          "seed": "6c2aa4a051e4f2013ac477b1",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.140465658383902,
+              "GradedHold": 4.978248078818994,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.887214214060808,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 9,
+          "seed": "a157374dbecc5389a387c3d0",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.054291479926203,
+              "GradedHold": 4.929844697063098,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.9933180064527285,
+              "GradedHold": 4.846323747736457,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 10,
+          "seed": "bff18a386a8644589937956c",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.106144298090902,
+              "GradedHold": 4.94103594050178,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.024805781356346,
+              "GradedHold": 4.85807095216781,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 11,
+          "seed": "c48593a30b636f0d0a420ab2",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.025425881654663,
+              "GradedHold": 4.871349749682853,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.964452408181191,
+              "GradedHold": 4.801617344632319,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 12,
+          "seed": "bfe077528fde30ce595149ff",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.13451401289143,
+              "GradedHold": 4.889677132292522,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.074801048901118,
+              "GradedHold": 4.819607487872827,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 13,
+          "seed": "07b7c01c9e6f5294c306e5ff",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.138077254350712,
+              "GradedHold": 5.043924791517219,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.982016347783397,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 14,
+          "seed": "4e5e1df88f060292c6baadee",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.083300389826202,
+              "GradedHold": 4.869564076871758,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.0223269163527275,
+              "GradedHold": 4.797818331080197,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 15,
+          "seed": "7bc97882a5a9bb12d37b8101",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.135325880663573,
+              "GradedHold": 4.80720680801294,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.074801048901118,
+              "GradedHold": 4.74625805387453,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 16,
+          "seed": "401b6d3bce6d9e4f3c613e7f",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.155230823210646,
+              "GradedHold": 4.990246539203171,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.024805781356346,
+              "GradedHold": 4.93949941213458,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 17,
+          "seed": "799647483de22eb83818688d",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.025869815687707,
+              "GradedHold": 4.906398808937867,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.964452408181191,
+              "GradedHold": 4.829348021322802,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 18,
+          "seed": "7cc1ab177270508195273c8c",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.083300389826202,
+              "GradedHold": 4.904359440045835,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.0223269163527275,
+              "GradedHold": 4.827861624047959,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 19,
+          "seed": "598b70ec7d17cdf6ff3f0965",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.038764145661244,
+              "GradedHold": 4.9020282818779535,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.977790672187771,
+              "GradedHold": 4.780927339150241,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 20,
+          "seed": "61658617fbc0a1f125fb893b",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.143944352605774,
+              "GradedHold": 4.968000649212129,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.053814691256345,
+              "GradedHold": 4.884777523181709,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 21,
+          "seed": "d173d6f3b2a6eff44e5d8c68",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.041669724507417,
+              "GradedHold": 4.90355925753215,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.981144892744962,
+              "GradedHold": 4.826210462723864,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 22,
+          "seed": "6d878c954b74875fd1205ebd",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.135153207990901,
+              "GradedHold": 4.886697432929669,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.053814691256345,
+              "GradedHold": 4.829598896125095,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 23,
+          "seed": "f96ed5405ef5d7eef07535a2",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.054291479926203,
+              "GradedHold": 4.858416858487529,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.9933180064527285,
+              "GradedHold": 4.7867420210492915,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 24,
+          "seed": "c7957f9d2b97ef642ccf14ae",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.137746568678321,
+              "GradedHold": 4.922370692911766,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.8651905556054125,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 25,
+          "seed": "3c5b49597c55c8a0be7f79d7",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.137103029099138,
+              "GradedHold": 4.992493269262887,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.9184855761869155,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 26,
+          "seed": "00a9fc9ebb0d6a01781be86b",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.05364794034702,
+              "GradedHold": 4.898014231846172,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.9933180064527285,
+              "GradedHold": 4.837282889048266,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 27,
+          "seed": "b3f851fbb6546670769bf5bc",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.041669724507417,
+              "GradedHold": 4.892563068911252,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 4.981144892744962,
+              "GradedHold": 4.823062441606512,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 28,
+          "seed": "06939d7687878fdbf99298b9",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.085135715250636,
+              "GradedHold": 4.909064471659053,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.024805781356346,
+              "GradedHold": 4.850646812371509,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 29,
+          "seed": "892a7cf7ee3daab925795e09",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.065794889276146,
+              "GradedHold": 4.940669960759026,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.005270057513691,
+              "GradedHold": 4.847773870286647,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 30,
+          "seed": "491ade9a49684d10f9c8943d",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.097843283533805,
+              "GradedHold": 4.965138863029482,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.0341507203547495,
+              "GradedHold": 4.869175243574484,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        },
+        {
+          "index": 31,
+          "seed": "66b5ef8181c178d1acd95d46",
+          "original": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.137746568678321,
+              "BinaryHold": 5.137746568678321,
+              "GradedHold": 4.952408934748659,
+              "RPTD1000": 5.4264298852994495
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 666,
+              "BinaryHold": 666,
+              "GradedHold": 666,
+              "RPTD1000": 666
+            },
+            "common_hours": 666,
+            "mae": {
+              "Equal": 5.076773095204847,
+              "BinaryHold": 5.076773095204847,
+              "GradedHold": 4.888752466550806,
+              "RPTD1000": 5.364120052405573
+            },
+            "evaluation_audits": {
+              "Equal": 334,
+              "BinaryHold": 334,
+              "GradedHold": 334
+            }
+          }
+        }
+      ],
+      "n": 32,
+      "original": {
+        "published": {
+          "Equal": 666,
+          "BinaryHold": 666,
+          "GradedHold": 666,
+          "RPTD1000": 666
+        },
+        "common_hours": 666,
+        "mae": {
+          "Equal": 5.137746568678321,
+          "BinaryHold": 5.095364563577365,
+          "GradedHold": 4.922181115135822,
+          "RPTD1000": 5.4264298852994495
+        },
+        "publication_rate": {
+          "Equal": 0.9910714285714286,
+          "BinaryHold": 0.9910714285714286,
+          "GradedHold": 0.9910714285714286,
+          "RPTD1000": 0.9910714285714286
+        },
+        "paired": {
+          "difference": -0.04238200510095641,
+          "absolute_difference": 0.04238200510095641,
+          "lower": -0.057667142220746814,
+          "upper": -0.027096867981166006,
+          "improvement_percent": 0.8249142797220363,
+          "min": -0.11232068702365794,
+          "max": 0.017484254532324606,
+          "negative": 24,
+          "zero": 3,
+          "positive": 5
+        },
+        "binary_vs_rptd_percent": -6.100978520315202,
+        "graded_vs_rptd_percent": -9.292458961455859
+      },
+      "prototype": {
+        "published": {
+          "Equal": 666,
+          "BinaryHold": 666,
+          "GradedHold": 666,
+          "RPTD1000": 666
+        },
+        "common_hours": 666,
+        "mae": {
+          "Equal": 5.076773095204847,
+          "BinaryHold": 5.028090586892079,
+          "GradedHold": 4.845765127523678,
+          "RPTD1000": 5.364120052405573
+        },
+        "publication_rate": {
+          "Equal": 0.9910714285714286,
+          "BinaryHold": 0.9910714285714286,
+          "GradedHold": 0.9910714285714286,
+          "RPTD1000": 0.9910714285714286
+        },
+        "paired": {
+          "difference": -0.048682508312767825,
+          "absolute_difference": 0.048682508312767825,
+          "lower": -0.06309093102560863,
+          "upper": -0.03427408559992702,
+          "improvement_percent": 0.958926219467043,
+          "min": -0.11232068702365616,
+          "max": 0,
+          "negative": 25,
+          "zero": 7,
+          "positive": 0
+        },
+        "binary_vs_rptd_percent": -6.264391218514952,
+        "graded_vs_rptd_percent": -9.663372926365351
+      }
+    },
+    "cairsense": {
+      "audits": {
+        "original": {
+          "Equal": {
+            "764": 32
+          },
+          "BinaryHold": {
+            "764": 32
+          },
+          "GradedHold": {
+            "764": 32
+          }
+        },
+        "prototype": {
+          "Equal": {
+            "764": 32
+          },
+          "BinaryHold": {
+            "764": 32
+          },
+          "GradedHold": {
+            "764": 32
+          }
+        }
+      },
+      "seeds": [
+        {
+          "index": 0,
+          "seed": "c385334f05a66700cfca1583",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.371558205760289,
+              "GradedHold": 2.873112827110982,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.3139172974425675,
+              "GradedHold": 2.8649394100935837,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 1,
+          "seed": "ea144411304b38284565d2b7",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.330100596878334,
+              "GradedHold": 2.9544071466510666,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.3154679392356616,
+              "GradedHold": 2.929576244658965,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 2,
+          "seed": "c1545f8efdc2471ebc1e14f4",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.1193091746837975,
+              "GradedHold": 2.8482190505307483,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.1032184585865252,
+              "GradedHold": 2.839149902407673,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 3,
+          "seed": "382d24e872a802e3a3086362",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.296802515837917,
+              "GradedHold": 2.865691598835106,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2242928668219943,
+              "GradedHold": 2.8622159034008887,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 4,
+          "seed": "e49c609a2391594398debd26",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.239240895405062,
+              "GradedHold": 2.8701747484134152,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.237894507817598,
+              "GradedHold": 2.8631893055506006,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 5,
+          "seed": "a74c37bbe9ecc56ea0b14398",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.162907816462239,
+              "GradedHold": 2.905490118208243,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.165718162929224,
+              "GradedHold": 2.8830266026213085,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 6,
+          "seed": "eb4d90943f189487f441d601",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.450496463101304,
+              "GradedHold": 2.955723742896985,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.408696573946833,
+              "GradedHold": 2.9477906897784014,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 7,
+          "seed": "35aae3ad4542c27798f97208",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.227133198776755,
+              "GradedHold": 2.799080900974131,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.221528193464122,
+              "GradedHold": 2.784845000836978,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 8,
+          "seed": "6c2aa4a051e4f2013ac477b1",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3090894670251596,
+              "GradedHold": 2.780214749709391,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.236216995195668,
+              "GradedHold": 2.762954167042108,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 9,
+          "seed": "a157374dbecc5389a387c3d0",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.214994258553722,
+              "GradedHold": 2.872961457393577,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2135244268489607,
+              "GradedHold": 2.8460945948848964,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 10,
+          "seed": "bff18a386a8644589937956c",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.313695400386846,
+              "GradedHold": 2.7366778969823016,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.309868333828626,
+              "GradedHold": 2.7259856863989125,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 11,
+          "seed": "c48593a30b636f0d0a420ab2",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.30807681583495,
+              "GradedHold": 2.834484886603814,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.303205902774503,
+              "GradedHold": 2.802564216539944,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 12,
+          "seed": "bfe077528fde30ce595149ff",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.234574807227249,
+              "GradedHold": 2.9499294892682504,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.209864425193204,
+              "GradedHold": 2.938768126051018,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 13,
+          "seed": "07b7c01c9e6f5294c306e5ff",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.137418510299024,
+              "GradedHold": 2.8464311367853106,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.1341427314125676,
+              "GradedHold": 2.84215083836338,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 14,
+          "seed": "4e5e1df88f060292c6baadee",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.0550499068711807,
+              "GradedHold": 2.912706126868289,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.051860619273636,
+              "GradedHold": 2.9044696664269343,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 15,
+          "seed": "7bc97882a5a9bb12d37b8101",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.4104039153334265,
+              "GradedHold": 2.843005108957609,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.4075950615055,
+              "GradedHold": 2.8242593106135763,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 16,
+          "seed": "401b6d3bce6d9e4f3c613e7f",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3365088585567952,
+              "GradedHold": 2.94319657929631,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.288872589855849,
+              "GradedHold": 2.9159066323353358,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 17,
+          "seed": "799647483de22eb83818688d",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.224314706504173,
+              "GradedHold": 2.8574181496291366,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.1785901265154197,
+              "GradedHold": 2.829058322415098,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 18,
+          "seed": "7cc1ab177270508195273c8c",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3003452087102443,
+              "GradedHold": 2.7712485243550318,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2621057323305678,
+              "GradedHold": 2.759012809618027,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 19,
+          "seed": "598b70ec7d17cdf6ff3f0965",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.2046410791144613,
+              "GradedHold": 2.837211018564792,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.202418851875589,
+              "GradedHold": 2.785295359132674,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 20,
+          "seed": "61658617fbc0a1f125fb893b",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3023162585216044,
+              "GradedHold": 2.9297317783401473,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.245061197307692,
+              "GradedHold": 2.8846632495585203,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 21,
+          "seed": "d173d6f3b2a6eff44e5d8c68",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.35866794171329,
+              "GradedHold": 2.858391806010483,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2886395140664755,
+              "GradedHold": 2.8534122003415185,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 22,
+          "seed": "6d878c954b74875fd1205ebd",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3175672261558096,
+              "GradedHold": 2.7512116176979893,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.238850540670482,
+              "GradedHold": 2.69970174608151,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 23,
+          "seed": "f96ed5405ef5d7eef07535a2",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.28099882425796,
+              "GradedHold": 2.93895640397877,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.257001813423185,
+              "GradedHold": 2.870660822725052,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 24,
+          "seed": "c7957f9d2b97ef642ccf14ae",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.3971276947144324,
+              "GradedHold": 2.8689720702249772,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.3497291821994386,
+              "GradedHold": 2.8505426923799644,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 25,
+          "seed": "3c5b49597c55c8a0be7f79d7",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.254938085853436,
+              "GradedHold": 2.7784740431590427,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2417046753655776,
+              "GradedHold": 2.715879421532823,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 26,
+          "seed": "00a9fc9ebb0d6a01781be86b",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.227852722614426,
+              "GradedHold": 2.865674722711842,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.2032257165299636,
+              "GradedHold": 2.772182974682789,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 27,
+          "seed": "b3f851fbb6546670769bf5bc",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.127166562913499,
+              "GradedHold": 2.969757682382312,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.1239927483375793,
+              "GradedHold": 2.9410398393481754,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 28,
+          "seed": "06939d7687878fdbf99298b9",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.2792030490070267,
+              "GradedHold": 2.8190897495367153,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.212329793262118,
+              "GradedHold": 2.8000821923837385,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 29,
+          "seed": "892a7cf7ee3daab925795e09",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.4839383556326586,
+              "GradedHold": 2.905443972446883,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.411428706616736,
+              "GradedHold": 2.8798444034071053,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 30,
+          "seed": "491ade9a49684d10f9c8943d",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.268596338111371,
+              "GradedHold": 2.8438032005875646,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.253725924282746,
+              "GradedHold": 2.8040632123114304,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        },
+        {
+          "index": 31,
+          "seed": "66b5ef8181c178d1acd95d46",
+          "original": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.46181993376794,
+              "BinaryHold": 3.304025668067075,
+              "GradedHold": 2.7406306115842938,
+              "RPTD1000": 2.7708471400036596
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 1531,
+              "BinaryHold": 1531,
+              "GradedHold": 1531,
+              "RPTD1000": 1531
+            },
+            "common_hours": 1531,
+            "mae": {
+              "Equal": 3.4301752570860327,
+              "BinaryHold": 3.3007751760162836,
+              "GradedHold": 2.731864927237067,
+              "RPTD1000": 2.770846871961766
+            },
+            "evaluation_audits": {
+              "Equal": 764,
+              "BinaryHold": 764,
+              "GradedHold": 764
+            }
+          }
+        }
+      ],
+      "n": 32,
+      "original": {
+        "published": {
+          "Equal": 1531,
+          "BinaryHold": 1531,
+          "GradedHold": 1531,
+          "RPTD1000": 1531
+        },
+        "common_hours": 1531,
+        "mae": {
+          "Equal": 3.46181993376794,
+          "BinaryHold": 3.2765331415276724,
+          "GradedHold": 2.860235091146735,
+          "RPTD1000": 2.7708471400036596
+        },
+        "publication_rate": {
+          "Equal": 0.5062830687830688,
+          "BinaryHold": 0.5062830687830688,
+          "GradedHold": 0.5062830687830688,
+          "RPTD1000": 0.5062830687830688
+        },
+        "paired": {
+          "difference": -0.18528679224026762,
+          "absolute_difference": 0.18528679224026762,
+          "lower": -0.21979884352525325,
+          "upper": -0.15077474095528198,
+          "improvement_percent": 5.352294336077624,
+          "min": -0.40677002689675934,
+          "max": 0.022118421864718574,
+          "negative": 31,
+          "zero": 0,
+          "positive": 1
+        },
+        "binary_vs_rptd_percent": 18.250230921195634,
+        "graded_vs_rptd_percent": 3.2260152446719683
+      },
+      "prototype": {
+        "published": {
+          "Equal": 1531,
+          "BinaryHold": 1531,
+          "GradedHold": 1531,
+          "RPTD1000": 1531
+        },
+        "common_hours": 1531,
+        "mae": {
+          "Equal": 3.4301752570860327,
+          "BinaryHold": 3.247358274529153,
+          "GradedHold": 2.83484970222375,
+          "RPTD1000": 2.770846871961766
+        },
+        "publication_rate": {
+          "Equal": 0.5062830687830688,
+          "BinaryHold": 0.5062830687830688,
+          "GradedHold": 0.5062830687830688,
+          "RPTD1000": 0.5062830687830688
+        },
+        "paired": {
+          "difference": -0.18281698255687973,
+          "absolute_difference": 0.18281698255687973,
+          "lower": -0.2131568610348687,
+          "upper": -0.15247710407889076,
+          "improvement_percent": 5.329668861065266,
+          "min": -0.3783146378123967,
+          "max": -0.01874655046929652,
+          "negative": 32,
+          "zero": 0,
+          "positive": 0
+        },
+        "binary_vs_rptd_percent": 17.197319974236457,
+        "graded_vs_rptd_percent": 2.3098652946010616
+      }
+    },
+    "epa_nc": {
+      "audits": {
+        "original": {
+          "Equal": {
+            "994": 32
+          },
+          "BinaryHold": {
+            "994": 32
+          },
+          "GradedHold": {
+            "994": 32
+          }
+        },
+        "prototype": {
+          "Equal": {
+            "994": 32
+          },
+          "BinaryHold": {
+            "994": 32
+          },
+          "GradedHold": {
+            "994": 32
+          }
+        }
+      },
+      "seeds": [
+        {
+          "index": 0,
+          "seed": "2ae4fb05f14a9988c91a20aa2fc6e61614d3437a2d23ec440241168a813c8d86",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.019692126307308,
+              "GradedHold": 5.003842031834627,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.019692126307308,
+              "GradedHold": 5.003842031834627,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 1,
+          "seed": "81332898263df322878e941f51cbcf6bf09f80824d71903bd2bb450f3b3a733f",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.028734544106691,
+              "GradedHold": 5.002468691558388,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.028734544106691,
+              "GradedHold": 5.002468691558388,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 2,
+          "seed": "83db94d65d6499c69b27201aee94aef0b4e6555b69894ce57676387095024d9f",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0098279615402275,
+              "GradedHold": 5.011015067672908,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0098279615402275,
+              "GradedHold": 5.011015067672908,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 3,
+          "seed": "29ae0f500c4ef975ea0a22f96e37323a3a053f01eef9e3cde8ded595303f99a1",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.025795110176006,
+              "GradedHold": 5.0025552372459074,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.025795110176006,
+              "GradedHold": 5.0025552372459074,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 4,
+          "seed": "770f96abfc76d49cf5abe4fefb68ec83f078961169bd21776e36cfcab2f0934f",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.016453226112239,
+              "GradedHold": 5.018533364971533,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.016453226112239,
+              "GradedHold": 5.018533364971533,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 5,
+          "seed": "480791b8a668530361507ac66d9d66d1e1edf1f9c951b0cdd0b73673f6b6c151",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.007245473948636,
+              "GradedHold": 5.0112916031256916,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.007245473948636,
+              "GradedHold": 5.0112916031256916,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 6,
+          "seed": "fa267548bc2c4e02b5d89c5a03a1c5ce4bf5ea47cce941cbfab07e36d8dfd4ad",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.030695248590306,
+              "GradedHold": 5.008840537603279,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.030695248590306,
+              "GradedHold": 5.008840537603279,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 7,
+          "seed": "83829e68edc8d37c714645a5dd903ed40acf2c7493c81151700fcbf2f5e3c365",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.006417022885387,
+              "GradedHold": 5.011153796758382,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.006417022885387,
+              "GradedHold": 5.011153796758382,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 8,
+          "seed": "a0ee8d9cb5dfca15a07c2942a0039f90869dd7c3be8b4fe6a679ed9b3f038ac9",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.018228963470178,
+              "GradedHold": 5.0195848609570755,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.018228963470178,
+              "GradedHold": 5.0195848609570755,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 9,
+          "seed": "a74b39cfda7201e3235bbd6273f5ec6d14eeed79033e682d1fd16c9adb587715",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.023863843725885,
+              "GradedHold": 5.000710037235246,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.023863843725885,
+              "GradedHold": 5.000710037235246,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 10,
+          "seed": "2a5891714e3817857c7824b771fc1abbadecf5ac54de61ce7cda724eff69b92b",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0365751477085725,
+              "GradedHold": 5.006077324841208,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0365751477085725,
+              "GradedHold": 5.006077324841208,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 11,
+          "seed": "b382a1d8d3afcbe8702afe343929edad278548165c6960c245bb12340a3ca8f2",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.015286035855895,
+              "GradedHold": 5.013904555127117,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.015286035855895,
+              "GradedHold": 5.013904555127117,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 12,
+          "seed": "8b99de6105b337d2449ebb2b29153c2e45ae9437eeb7be9a09f8047142399993",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.014889268559292,
+              "GradedHold": 5.008613078511132,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.014889268559292,
+              "GradedHold": 5.008613078511132,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 13,
+          "seed": "a0af15fcbfbfe623880d66336354eb3fafb2a7061a5aed9ef3e45fa66c83595e",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.020665277339602,
+              "GradedHold": 5.009359973071738,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.020665277339602,
+              "GradedHold": 5.009359973071738,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 14,
+          "seed": "76f0ff18155f013660356c322167cebbfec8af6ffd0ad891fc9ea7da6bdc77b2",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.022599680143731,
+              "GradedHold": 4.998468451578426,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.022599680143731,
+              "GradedHold": 4.998468451578426,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 15,
+          "seed": "bc700d3d9561f7b4a4e58e42cb41dca4c82435063b01ecd940afd89c94020d2d",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.022816323704319,
+              "GradedHold": 5.008292775552805,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.022816323704319,
+              "GradedHold": 5.008292775552805,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 16,
+          "seed": "e2f542f0e485473a1263a3e035b457feecbc733a179a5abcfb5de5664585fdd0",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.03251352483237,
+              "GradedHold": 5.0041180159575,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.03251352483237,
+              "GradedHold": 5.0041180159575,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 17,
+          "seed": "3076f435b86b7f5fa405e720309f515fbb1bf037d549066f6fe6e5e8fb09dd5b",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.025412765664367,
+              "GradedHold": 4.997815394032798,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.025412765664367,
+              "GradedHold": 4.997815394032798,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 18,
+          "seed": "917fe18d70669d4ae2a8a62dd91c7b758c801a9125082f8bd4567ee8677e3da0",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.011085115537801,
+              "GradedHold": 5.01098380865993,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.011085115537801,
+              "GradedHold": 5.01098380865993,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 19,
+          "seed": "b7058bbb5ed7f26abc27e0fc3b0ba07ef3ba24a317311b6531f8832984c4378f",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.00992551992381,
+              "GradedHold": 5.005592596455834,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.00992551992381,
+              "GradedHold": 5.005592596455834,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 20,
+          "seed": "27e0120b9216b1bbad7a6faeba0037d53384ca3c4d542852fa360ec5f20b8ffb",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0119477943321975,
+              "GradedHold": 5.0096111934058865,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0119477943321975,
+              "GradedHold": 5.0096111934058865,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 21,
+          "seed": "421dc63608ecaffc8a78f475978420f1f3b711233af3772d036b1e165a143e61",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.026995522826881,
+              "GradedHold": 5.002512841221814,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.026995522826881,
+              "GradedHold": 5.002512841221814,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 22,
+          "seed": "e426744e982998dd3e692b31e3c6a69b1bce7cceaa614954acf81ad55435e963",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0255135844490155,
+              "GradedHold": 5.008693968972444,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0255135844490155,
+              "GradedHold": 5.008693968972444,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 23,
+          "seed": "3f550c2334b0a8dbdf3d1db6467982dd7f2315c40be69cd05fe7e5039d344812",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.020013191571613,
+              "GradedHold": 5.018145461625963,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.020013191571613,
+              "GradedHold": 5.018145461625963,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 24,
+          "seed": "a5e173aa8352ec8f53952d69e702535bf4f6c080766b7df4487266e8252000a1",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.004459765799152,
+              "GradedHold": 5.012679663752077,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.004459765799152,
+              "GradedHold": 5.012679663752077,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 25,
+          "seed": "1069e7b3c7efc14c960d7254f2ad993ec5f5d2d26ad3f65ec754ce98be8ca887",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.009148663180019,
+              "GradedHold": 5.015841776436846,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.009148663180019,
+              "GradedHold": 5.015841776436846,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 26,
+          "seed": "f777ac68022ceefeff82ab2fb2b6123dae34409823d26a7571950a7556952362",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.005681727460835,
+              "GradedHold": 5.0061088114791135,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.005681727460835,
+              "GradedHold": 5.0061088114791135,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 27,
+          "seed": "0ffb274e7e31ab9dde5d40cc2e92e8e3d8cad8e6f18e52a9baab331f0747dfcb",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.026546924225391,
+              "GradedHold": 5.0186488182450155,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.026546924225391,
+              "GradedHold": 5.0186488182450155,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 28,
+          "seed": "d73f4c86f7a5d576d9997fee9d1f02b51697e59b0f6600e1c8e2953c55ca80ca",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.021630680059306,
+              "GradedHold": 5.017337613757793,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.021630680059306,
+              "GradedHold": 5.017337613757793,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 29,
+          "seed": "7fa3a0334f15e1932014aef847720f08fdcb3272d3dfd39295c3666a9c8e02d1",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.024047681467888,
+              "GradedHold": 5.011369862711416,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.024047681467888,
+              "GradedHold": 5.011369862711416,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 30,
+          "seed": "28e982434aaa65efc3c1e503a4ae96cd8d3a655d075d3b2eded1b131301980c6",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0254303896040415,
+              "GradedHold": 5.0161587429123236,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.0254303896040415,
+              "GradedHold": 5.0161587429123236,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        },
+        {
+          "index": 31,
+          "seed": "32c046be914014794972606861dd4a733569c2aacd4896518195b9e211569909",
+          "original": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.04435109316934,
+              "GradedHold": 5.015367440848069,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          },
+          "prototype": {
+            "published": {
+              "Equal": 2016,
+              "BinaryHold": 2016,
+              "GradedHold": 2016,
+              "RPTD1000": 2016
+            },
+            "common_hours": 1996,
+            "mae": {
+              "Equal": 5.062951736806947,
+              "BinaryHold": 5.04435109316934,
+              "GradedHold": 5.015367440848069,
+              "RPTD1000": 4.878253707318752
+            },
+            "evaluation_audits": {
+              "Equal": 994,
+              "BinaryHold": 994,
+              "GradedHold": 994
+            }
+          }
+        }
+      ],
+      "n": 32,
+      "original": {
+        "published": {
+          "Equal": 2016,
+          "BinaryHold": 2016,
+          "GradedHold": 2016,
+          "RPTD1000": 2016
+        },
+        "common_hours": 1996,
+        "mae": {
+          "Equal": 5.062951736806947,
+          "BinaryHold": 5.020140287446197,
+          "GradedHold": 5.009553043691259,
+          "RPTD1000": 4.878253707318752
+        },
+        "publication_rate": {
+          "Equal": 1,
+          "BinaryHold": 1,
+          "GradedHold": 1,
+          "RPTD1000": 1
+        },
+        "paired": {
+          "difference": -0.04281144936075004,
+          "absolute_difference": 0.04281144936075004,
+          "lower": -0.046239711997652304,
+          "upper": -0.03938318672384778,
+          "improvement_percent": 0.8455828059650822,
+          "min": -0.05849197100779513,
+          "max": -0.018600643637607384,
+          "negative": 32,
+          "zero": 0,
+          "positive": 0
+        },
+        "binary_vs_rptd_percent": 2.9085527043125166,
+        "graded_vs_rptd_percent": 2.691523324740595
+      },
+      "prototype": {
+        "published": {
+          "Equal": 2016,
+          "BinaryHold": 2016,
+          "GradedHold": 2016,
+          "RPTD1000": 2016
+        },
+        "common_hours": 1996,
+        "mae": {
+          "Equal": 5.062951736806947,
+          "BinaryHold": 5.020140287446197,
+          "GradedHold": 5.009553043691259,
+          "RPTD1000": 4.878253707318752
+        },
+        "publication_rate": {
+          "Equal": 1,
+          "BinaryHold": 1,
+          "GradedHold": 1,
+          "RPTD1000": 1
+        },
+        "paired": {
+          "difference": -0.04281144936075004,
+          "absolute_difference": 0.04281144936075004,
+          "lower": -0.046239711997652304,
+          "upper": -0.03938318672384778,
+          "improvement_percent": 0.8455828059650822,
+          "min": -0.05849197100779513,
+          "max": -0.018600643637607384,
+          "negative": 32,
+          "zero": 0,
+          "positive": 0
+        },
+        "binary_vs_rptd_percent": 2.9085527043125166,
+        "graded_vs_rptd_percent": 2.691523324740595
+      }
+    }
+  }
+}

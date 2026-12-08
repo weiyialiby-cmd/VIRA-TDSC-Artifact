@@ -1,0 +1,74 @@
+[
+  {
+    "id": "n6_A-History_r0",
+    "n": 6,
+    "method": "A-History",
+    "replicate": 0
+  },
+  {
+    "id": "n6_A-Equal_r0",
+    "n": 6,
+    "method": "A-Equal",
+    "replicate": 0
+  },
+  {
+    "id": "n6_A-Equal_r1",
+    "n": 6,
+    "method": "A-Equal",
+    "replicate": 1
+  },
+  {
+    "id": "n6_A-History_r1",
+    "n": 6,
+    "method": "A-History",
+    "replicate": 1
+  },
+  {
+    "id": "n6_A-History_r2",
+    "n": 6,
+    "method": "A-History",
+    "replicate": 2
+  },
+  {
+    "id": "n6_A-Equal_r2",
+    "n": 6,
+    "method": "A-Equal",
+    "replicate": 2
+  },
+  {
+    "id": "n30_A-History_r0",
+    "n": 30,
+    "method": "A-History",
+    "replicate": 0
+  },
+  {
+    "id": "n30_A-Equal_r0",
+    "n": 30,
+    "method": "A-Equal",
+    "replicate": 0
+  },
+  {
+    "id": "n30_A-Equal_r1",
+    "n": 30,
+    "method": "A-Equal",
+    "replicate": 1
+  },
+  {
+    "id": "n30_A-History_r1",
+    "n": 30,
+    "method": "A-History",
+    "replicate": 1
+  },
+  {
+    "id": "n30_A-History_r2",
+    "n": 30,
+    "method": "A-History",
+    "replicate": 2
+  },
+  {
+    "id": "n30_A-Equal_r2",
+    "n": 30,
+    "method": "A-Equal",
+    "replicate": 2
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "metrics": [
+    {
+      "site": "senseurcity",
+      "regime": "drift",
+      "quorum": 2,
+      "seeds": 32,
+      "window_start": 224,
+      "window_stop_exclusive": 448,
+      "window_hours": 224,
+      "common_hours": 223,
+      "mae": {
+        "Equal": 33.57681589994991,
+        "RPTD": 40.50326115132265,
+        "BetaRate": 29.374935857235148,
+        "BinaryHold": 6.910384705505579,
+        "History": 7.017653475723102
+      },
+      "audits_per_seed": {
+        "Equal": [
+          112
+        ],
+        "RPTD": [
+          0
+        ],
+        "BetaRate": [
+          112
+        ],
+        "BinaryHold": [
+          112
+        ],
+        "History": [
+          112
+        ]
+      }
+    },
+    {
+      "site": "cairsense",
+      "regime": "drift",
+      "quorum": 2,
+      "seeds": 32,
+      "window_start": 1008,
+      "window_stop_exclusive": 2016,
+      "window_hours": 1008,
+      "common_hours": 333,
+      "mae": {
+        "Equal": 12.995365483185633,
+        "RPTD": 20.176964938668814,
+        "BetaRate": 10.906182211086813,
+        "BinaryHold": 6.852000313381181,
+        "History": 6.576119284714941
+      },
+      "audits_per_seed": {
+        "Equal": [
+          166
+        ],
+        "RPTD": [
+          0
+        ],
+        "BetaRate": [
+          166
+        ],
+        "BinaryHold": [
+          166
+        ],
+        "History": [
+          166
+        ]
+      }
+    }
+  ],
+  "paired": [
+    {
+      "site": "senseurcity",
+      "comparison": "History - Equal",
+      "n": 32,
+      "df": 31,
+      "difference": -26.559162424226802,
+      "lower": -26.98716355698166,
+      "upper": -26.131161291471944
+    },
+    {
+      "site": "senseurcity",
+      "comparison": "History - RPTD",
+      "n": 32,
+      "df": 31,
+      "difference": -33.485607675599546,
+      "lower": -41.21923224743527,
+      "upper": -25.75198310376382
+    },
+    {
+      "site": "senseurcity",
+      "comparison": "History - BetaRate",
+      "n": 32,
+      "df": 31,
+      "difference": -22.357282381512043,
+      "lower": -22.81586545939816,
+      "upper": -21.898699303625925
+    },
+    {
+      "site": "cairsense",
+      "comparison": "History - Equal",
+      "n": 32,
+      "df": 31,
+      "difference": -6.4192461984706926,
+      "lower": -6.7969408597136125,
+      "upper": -6.041551537227773
+    },
+    {
+      "site": "cairsense",
+      "comparison": "History - RPTD",
+      "n": 32,
+      "df": 31,
+      "difference": -13.600845653953874,
+      "lower": -17.17177993185306,
+      "upper": -10.029911376054688
+    },
+    {
+      "site": "cairsense",
+      "comparison": "History - BetaRate",
+      "n": 32,
+      "df": 31,
+      "difference": -4.330062926371873,
+      "lower": -4.706551828576794,
+      "upper": -3.9535740241669526
+    }
+  ],
+  "cairsense_losses": {
+    "planned": 3024,
+    "scored": 1531,
+    "excluded": 1493,
+    "rptd_only_at_table3_input": 0,
+    "categories": [
+      {
+        "reason": "no_reference_minutes",
+        "hours": 155,
+        "pct_excluded": 10.381781647689216,
+        "pct_planned": 5.125661375661376
+      },
+      {
+        "reason": "reference_1_44",
+        "hours": 5,
+        "pct_excluded": 0.33489618218352313,
+        "pct_planned": 0.16534391534391535
+      },
+      {
+        "reason": "fewer_than_two",
+        "hours": 148,
+        "pct_excluded": 9.912926992632284,
+        "pct_planned": 4.894179894179894
+      },
+      {
+        "reason": "exactly_two",
+        "hours": 2,
+        "pct_excluded": 0.13395847287340926,
+        "pct_planned": 0.06613756613756613
+      },
+      {
+        "reason": "three_to_five",
+        "hours": 1182,
+        "pct_excluded": 79.16945746818486,
+        "pct_planned": 39.08730158730159
+      },
+      {
+        "reason": "six_without_overlap",
+        "hours": 1,
+        "pct_excluded": 0.06697923643670463,
+        "pct_planned": 0.03306878306878307
+      }
+    ]
+  }
+}

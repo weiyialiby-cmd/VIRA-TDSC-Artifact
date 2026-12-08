@@ -1,0 +1,36 @@
+% Stage B, shifted arm; columns: regime, method, total publication percentage,
+% drift MAE, drift MAE on all-method common rounds, key MAE, recovery MAE.
+% Units are report units. Missing estimates have no paired publications.
+% Key: missing drift rounds (intermittent/gapped), 192--255 (biased), 128--175 (short).
+% Recovery starts at 176 for short drift, at 320 otherwise; last round 511.
+Intermittent & Equal & 100.00 & 9.378 & 9.382 & 9.378 & 0.141\\
+ & RPTD & 100.00 & 13.616 & 13.619 & 13.616 & 0.209\\
+ & Beta-Rate & 100.00 & 8.908 & 8.924 & 8.905 & 0.146\\
+ & Hold & 100.00 & 8.434 & 8.467 & 8.426 & 0.173\\
+ & History & 100.00 & 8.736 & 8.757 & 8.731 & 0.154\\
+ & Direct-Ref & 20.12 & 0.276 & 0.276 & \textemdash{} & 0.273\\
+ & Ref-First (History) & 100.00 & 7.057 & 0.276 & 8.731 & 0.177\\
+\midrule
+Gapped & Equal & 100.00 & 9.378 & 9.380 & 9.377 & 0.141\\
+ & RPTD & 100.00 & 13.616 & 13.387 & 13.846 & 0.209\\
+ & Beta-Rate & 100.00 & 8.310 & 8.672 & 7.947 & 0.141\\
+ & Hold & 100.00 & 6.892 & 7.697 & 6.087 & 0.168\\
+ & History & 100.00 & 7.412 & 8.055 & 6.769 & 0.151\\
+ & Direct-Ref & 81.25 & 0.278 & 0.278 & \textemdash{} & 0.280\\
+ & Ref-First (History) & 100.00 & 3.524 & 0.278 & 6.769 & 0.280\\
+\midrule
+Biased & Equal & 100.00 & 9.378 & 9.378 & 9.377 & 0.141\\
+ & RPTD & 100.00 & 13.616 & 13.616 & 13.782 & 0.209\\
+ & Beta-Rate & 100.00 & 8.440 & 8.440 & 8.414 & 0.144\\
+ & Hold & 100.00 & 7.009 & 7.009 & 7.165 & 0.176\\
+ & History & 100.00 & 7.626 & 7.626 & 7.656 & 0.161\\
+ & Direct-Ref & 100.00 & 2.183 & 2.183 & 5.993 & 0.280\\
+ & Ref-First (History) & 100.00 & 2.183 & 2.183 & 5.993 & 0.280\\
+\midrule
+Short & Equal & 100.00 & 2.680 & 2.680 & 2.680 & 0.141\\
+ & RPTD & 100.00 & 3.125 & 3.125 & 3.125 & 0.191\\
+ & Beta-Rate & 100.00 & 2.603 & 2.603 & 2.603 & 0.137\\
+ & Hold & 100.00 & 2.470 & 2.470 & 2.470 & 0.154\\
+ & History & 100.00 & 2.529 & 2.529 & 2.529 & 0.144\\
+ & Direct-Ref & 100.00 & 0.271 & 0.271 & 0.271 & 0.281\\
+ & Ref-First (History) & 100.00 & 0.271 & 0.271 & 0.271 & 0.281\\

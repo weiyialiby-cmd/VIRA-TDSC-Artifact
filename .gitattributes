@@ -1,0 +1,5 @@
+# Preserve the byte digests in MANIFEST.sha256 on every platform.
+* -text
+*.zip binary
+*.gz binary
+

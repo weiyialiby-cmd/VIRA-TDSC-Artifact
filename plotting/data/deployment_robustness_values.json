@@ -1,0 +1,238 @@
+{
+  "portable_replay_inputs_sha256": {
+    "deployment_audit_seed_mae.csv": "ebfe34c4d918664b0e404a6bba9be215458800923ccf3daf1c71456928524562",
+    "epa_audit_seed_mae.csv": "2b0de9c55de2f3365a35c9732f98ddf3222072eb3b8569ada3b96cebf831d699",
+    "six_worker_median_inputs.csv.gz": "99a4888a528322f2214bcdb60523805642f4910b6c74d3c80333ee86b729afd8",
+    "audit_capacity_summary.json": "b56bd57e32e3934bb71c9d87c0d14efc8eb6a68db98b03ed00ad0da9d0719ed4",
+    "audit_capacity_worlds.csv": "8dd73526b8775da3b8bfd28fb5ec4733b349f6423c351cbebfa3c702121cb070"
+  },
+  "deployment_MAE_micrograms_per_cubic_metre": {
+    "senseurcity": {
+      "Equal": 5.076773095204847,
+      "BinaryHold": 5.028090586892079,
+      "GradedHold": 4.845765127523678,
+      "RPTD1000": 5.364120052405573
+    },
+    "cairsense": {
+      "Equal": 3.4301752570860327,
+      "BinaryHold": 3.247358274529153,
+      "GradedHold": 2.83484970222375,
+      "RPTD1000": 2.770846871961766
+    },
+    "epa_nc": {
+      "Equal": 5.062951736806947,
+      "BinaryHold": 5.020140287446197,
+      "GradedHold": 5.009553043691259,
+      "RPTD1000": 4.878253707318752
+    }
+  },
+  "deployment_seed_paired_MAE": {
+    "senseurcity": {
+      "BinaryHold-minus-Equal": {
+        "difference": -0.048682508312767825,
+        "lower": -0.06309093102560863,
+        "upper": -0.03427408559992702
+      },
+      "GradedHold-minus-Equal": {
+        "difference": -0.23100796768116866,
+        "lower": -0.25185047605943306,
+        "upper": -0.21016545930290423
+      },
+      "GradedHold-minus-BinaryHold": {
+        "difference": -0.18232545936840083,
+        "lower": -0.19988701064574782,
+        "upper": -0.16476390809105385
+      },
+      "BinaryHold-minus-RPTD1000": {
+        "difference": -0.33602946551349394,
+        "lower": -0.35043788822633476,
+        "upper": -0.3216210428006531
+      },
+      "GradedHold-minus-RPTD1000": {
+        "difference": -0.5183549248818948,
+        "lower": -0.5391974332601592,
+        "upper": -0.49751241650363043
+      }
+    },
+    "cairsense": {
+      "BinaryHold-minus-Equal": {
+        "difference": -0.18281698255687973,
+        "lower": -0.2131568610348687,
+        "upper": -0.15247710407889076
+      },
+      "GradedHold-minus-Equal": {
+        "difference": -0.5953255548622828,
+        "lower": -0.6199494638578131,
+        "upper": -0.5707016458667524
+      },
+      "GradedHold-minus-BinaryHold": {
+        "difference": -0.41250857230540305,
+        "lower": -0.4519929572443621,
+        "upper": -0.373024187366444
+      },
+      "BinaryHold-minus-RPTD1000": {
+        "difference": 0.4765114025673869,
+        "lower": 0.4461715240893979,
+        "upper": 0.5068512810453758
+      },
+      "GradedHold-minus-RPTD1000": {
+        "difference": 0.06400283026198385,
+        "lower": 0.03937892126645352,
+        "upper": 0.08862673925751417
+      }
+    },
+    "epa_nc": {
+      "BinaryHold-minus-Equal": {
+        "difference": -0.04281144936075004,
+        "lower": -0.046239711997652304,
+        "upper": -0.03938318672384778
+      },
+      "GradedHold-minus-Equal": {
+        "difference": -0.05339869311568807,
+        "lower": -0.0555949357235957,
+        "upper": -0.05120245050778043
+      },
+      "GradedHold-minus-BinaryHold": {
+        "difference": -0.010587243754938025,
+        "lower": -0.014981492348854972,
+        "upper": -0.006192995161021077
+      },
+      "BinaryHold-minus-RPTD1000": {
+        "difference": 0.14188658012744498,
+        "lower": 0.13845831749054271,
+        "upper": 0.14531484276434725
+      },
+      "GradedHold-minus-RPTD1000": {
+        "difference": 0.13129933637250696,
+        "lower": 0.12910309376459933,
+        "upper": 0.1334955789804146
+      }
+    }
+  },
+  "deployment_pairing": "Two-sided marginal 95% Student intervals (31 df), paired by audit seed on the same fixed deployment. Equal is a fixed coefficient, independent of the audit draw.",
+  "common_evaluable_hours": {
+    "senseurcity": 666,
+    "cairsense": 1531,
+    "epa_nc": 1996
+  },
+  "simulated_reference_MAE": {
+    "wrong": {
+      "direct": 6.02724609375,
+      "history": 2.4977669635585875
+    },
+    "noisy": {
+      "direct": 0.27960937500000005,
+      "history": 0.14779743472878748
+    }
+  },
+  "reference_comparisons": {
+    "wrong": "6 workers, rounds 8–11, reference-first-tuned History, 128 repetitions × 26 conditions × 4 rounds",
+    "noisy": "100 workers, continuous noisy reference, 1 audit/round, recovery rounds 320–511, 32 repetitions × 192 rounds"
+  },
+  "backend_cell_MAE": {
+    "none": {
+      "normal": {
+        "rptd_plaintext": 0.4451215888852664,
+        "vira_B_mean": 0.351212869140625,
+        "vira_B_robust": 0.351212869140625,
+        "equal_B_robust": 0.38108180989583323,
+        "median": 0.3003450520833333
+      },
+      "gap_return": {
+        "rptd_plaintext": 0.4451215888852664,
+        "vira_B_mean": 0.35618262109375004,
+        "vira_B_robust": 0.35618262109375004,
+        "equal_B_robust": 0.38108180989583323,
+        "median": 0.3003450520833333
+      },
+      "wrong": {
+        "rptd_plaintext": 0.4451215888852664,
+        "vira_B_mean": 0.35714871223958333,
+        "vira_B_robust": 0.35714871223958333,
+        "equal_B_robust": 0.38108180989583323,
+        "median": 0.3003450520833333
+      }
+    },
+    "persistent": {
+      "normal": {
+        "rptd_plaintext": 0.7083671323138702,
+        "vira_B_mean": 0.9931189824218751,
+        "vira_B_robust": 0.7089926888020833,
+        "equal_B_robust": 1.3276953138020833,
+        "median": 0.3893782552083334
+      },
+      "gap_return": {
+        "rptd_plaintext": 0.7083671323138702,
+        "vira_B_mean": 1.1449288841145835,
+        "vira_B_robust": 0.7932459524739583,
+        "equal_B_robust": 1.3276953138020833,
+        "median": 0.3893782552083334
+      },
+      "wrong": {
+        "rptd_plaintext": 0.7083671323138702,
+        "vira_B_mean": 1.0830817115885418,
+        "vira_B_robust": 0.7611899921875,
+        "equal_B_robust": 1.3276953138020833,
+        "median": 0.3893782552083334
+      }
+    },
+    "periodic": {
+      "normal": {
+        "rptd_plaintext": 0.7079678542317492,
+        "vira_B_mean": 0.9028758463541667,
+        "vira_B_robust": 0.6656511529947917,
+        "equal_B_robust": 0.8618804270833332,
+        "median": 0.345869140625
+      },
+      "gap_return": {
+        "rptd_plaintext": 0.7079678542317492,
+        "vira_B_mean": 0.940349150390625,
+        "vira_B_robust": 0.6903674309895833,
+        "equal_B_robust": 0.8618804270833332,
+        "median": 0.345869140625
+      },
+      "wrong": {
+        "rptd_plaintext": 0.7079678542317492,
+        "vira_B_mean": 0.9092557330729167,
+        "vira_B_robust": 0.6714935631510417,
+        "equal_B_robust": 0.8618804270833332,
+        "median": 0.345869140625
+      }
+    },
+    "delayed": {
+      "normal": {
+        "rptd_plaintext": 0.8459961906224737,
+        "vira_B_mean": 0.9426089713541667,
+        "vira_B_robust": 0.6881087701822916,
+        "equal_B_robust": 1.0082942747395833,
+        "median": 0.35924479166666673
+      },
+      "gap_return": {
+        "rptd_plaintext": 0.8459961906224737,
+        "vira_B_mean": 1.292093240234375,
+        "vira_B_robust": 0.9046830319010416,
+        "equal_B_robust": 1.0082942747395833,
+        "median": 0.35924479166666673
+      },
+      "wrong": {
+        "rptd_plaintext": 0.8459961906224737,
+        "vira_B_mean": 1.1169079134114583,
+        "vira_B_robust": 0.79584190625,
+        "equal_B_robust": 1.0082942747395833,
+        "median": 0.35924479166666673
+      }
+    }
+  },
+  "backend_averaging": "Each cell averages 64 repetitions × 24 common rounds. Panel c averages the three reference conditions equally within a bias pattern. Panel d averages all twelve cells equally.",
+  "deployment_report_admission": {
+    "quantization_scale": 100,
+    "inclusive_encoded_interval": [
+      0,
+      10000
+    ],
+    "unit": "micrograms per cubic metre",
+    "out_of_range": "reject before computing the lock and testing the publication quorum",
+    "replay_file": "deployment_range_seed_metrics.json",
+    "replay_sha256": "f5b520dc005e966645acf74003a03979d8d15ed067fc5f7fc9ee71210bb9fc9c"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "R5": {
+    "test_repetitions": 128,
+    "conditions": 104,
+    "rounds": 24,
+    "test_mae": {
+      "Window": 1.9305768931401732,
+      "History": 1.9413693714736808,
+      "Hold": 1.9669770174341366
+    }
+  },
+  "R3": {
+    "repetitions": 64,
+    "conditions": 12,
+    "rounds": 24,
+    "common_releases": 18432,
+    "overall_mae": {
+      "VIRA-Linear": 0.8658137196180556,
+      "VIRA-Robust": 0.6453432242838542,
+      "RPTD": 0.6768631915133398,
+      "Median": 0.3487093098958334,
+      "Equal-Robust": 0.8947379563802083
+    },
+    "reduction_percent_vira_robust_vs_rptd": 4.6567707661888
+  }
+}

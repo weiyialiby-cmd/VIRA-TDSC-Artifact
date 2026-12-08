@@ -1,0 +1,31 @@
+% Use inside a seven-column tabular; requires booktabs.
+\multicolumn{7}{l}{\textit{Observed deployment hours, common support}}\\
+Site & Quorum & Common/planned & Equal & Binary Hold & Graded Hold & RPTD\\
+\midrule
+SensEURCity & 2 & 666/672 & 5.077 & 5.028 & 4.846 & 5.364\\
+SensEURCity & 3 & 666/672 & 5.077 & 5.028 & 4.846 & 5.364\\
+CAIRSENSE & 2 & 1531/3024 & 3.430 & 3.247 & 2.835 & 2.771\\
+CAIRSENSE & 3 & 1531/3024 & 3.430 & 3.247 & 2.835 & 2.771\\
+\midrule
+\multicolumn{7}{l}{\textit{CAIRSENSE: 1,493 unscored of 3,024 planned hours}}\\
+\multicolumn{4}{l}{First applicable raw-data reason} & Hours & \% unscored & \% planned\\
+\multicolumn{4}{l}{No valid reference minute} & 155 & 10.38 & 5.13\\
+\multicolumn{4}{l}{Only 1--44 valid reference minutes} & 5 & 0.33 & 0.17\\
+\multicolumn{4}{l}{Fewer than two eligible device series} & 148 & 9.91 & 4.89\\
+\multicolumn{4}{l}{Exactly two eligible device series} & 2 & 0.13 & 0.07\\
+\multicolumn{4}{l}{Three to five eligible device series} & 1182 & 79.17 & 39.09\\
+\multicolumn{4}{l}{Six individually eligible, fewer than 45 joint minutes} & 1 & 0.07 & 0.03\\
+\midrule
+\multicolumn{7}{l}{\textit{Injected four-device drift on real noise and missingness, quorum 2}}\\
+Site & Common/window & Equal & RPTD & Beta-Rate & Binary Hold & History\\
+SensEURCity & 223/224 & 33.577 & 40.503 & 29.375 & 6.910 & 7.018\\
+CAIRSENSE & 333/1008 & 12.995 & 20.177 & 10.906 & 6.852 & 6.576\\
+\midrule
+\multicolumn{7}{l}{\textit{History minus comparator, paired MAE difference and 95\% Student interval}}\\
+Site & \multicolumn{2}{l}{Comparator} & Difference & \multicolumn{3}{l}{95\% CI}\\
+SensEURCity & \multicolumn{2}{l}{Equal} & -26.559 & \multicolumn{3}{l}{[-26.987, -26.131]}\\
+SensEURCity & \multicolumn{2}{l}{RPTD} & -33.486 & \multicolumn{3}{l}{[-41.219, -25.752]}\\
+SensEURCity & \multicolumn{2}{l}{Beta-Rate} & -22.357 & \multicolumn{3}{l}{[-22.816, -21.899]}\\
+CAIRSENSE & \multicolumn{2}{l}{Equal} & -6.419 & \multicolumn{3}{l}{[-6.797, -6.042]}\\
+CAIRSENSE & \multicolumn{2}{l}{RPTD} & -13.601 & \multicolumn{3}{l}{[-17.172, -10.030]}\\
+CAIRSENSE & \multicolumn{2}{l}{Beta-Rate} & -4.330 & \multicolumn{3}{l}{[-4.707, -3.954]}\\

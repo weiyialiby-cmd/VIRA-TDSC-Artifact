@@ -1,0 +1,432 @@
+{
+  "quantiles": "inclusive linear interpolation at positions (N-1)*p; median [Q1, Q3]",
+  "byte_scope": "Sum of actual P-to-A and A-to-P application frames, each counted once; includes signatures and four-byte length prefixes.",
+  "round_trip_scope": "Count from consecutive message directions, with one completed request/receipt flight per active phase.",
+  "two_share_scope": "Online lower-bound implementation with shares already admitted, fresh multiplication triples available, and no client joint-proof or offline preprocessing cost.",
+  "warmups_per_configuration": 3,
+  "measured_pairs_per_configuration": 30,
+  "verified_pairs_including_warmups": 198,
+  "verified_measured_pairs": 180,
+  "configurations": [
+    {
+      "n": 6,
+      "k": 1,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 280.697525,
+            "median": 281.892,
+            "q3": 283.925125
+          },
+          "frame_bytes": {
+            "q1": 4289.0,
+            "median": 4291.5,
+            "q3": 4292.0
+          },
+          "p_to_a_bytes": {
+            "q1": 3926.0,
+            "median": 3926.0,
+            "q3": 3926.0
+          },
+          "a_to_p_bytes": {
+            "q1": 365.0,
+            "median": 366.0,
+            "q3": 366.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 1.7703,
+            "median": 2.01815,
+            "q3": 2.124375
+          },
+          "frame_bytes": {
+            "q1": 2249.0,
+            "median": 2251.0,
+            "q3": 2252.0
+          },
+          "p_to_a_bytes": {
+            "q1": 1745.0,
+            "median": 1747.0,
+            "q3": 1748.0
+          },
+          "a_to_p_bytes": {
+            "q1": 503.0,
+            "median": 504.0,
+            "q3": 505.75
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 421.775875,
+            "median": 430.2737,
+            "q3": 435.915475
+          },
+          "frame_bytes": {
+            "q1": 5368.0,
+            "median": 5370.5,
+            "q3": 5371.0
+          },
+          "p_to_a_bytes": {
+            "q1": 5003.0,
+            "median": 5003.0,
+            "q3": 5003.0
+          },
+          "a_to_p_bytes": {
+            "q1": 367.0,
+            "median": 368.0,
+            "q3": 368.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 1.7972000000000001,
+            "median": 2.0707,
+            "q3": 2.2389
+          },
+          "frame_bytes": {
+            "q1": 2298.0,
+            "median": 2301.0,
+            "q3": 2302.75
+          },
+          "p_to_a_bytes": {
+            "q1": 1792.0,
+            "median": 1795.0,
+            "q3": 1796.0
+          },
+          "a_to_p_bytes": {
+            "q1": 505.0,
+            "median": 506.0,
+            "q3": 507.75
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    },
+    {
+      "n": 30,
+      "k": 1,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 293.06489999999997,
+            "median": 297.77845,
+            "q3": 301.6168
+          },
+          "frame_bytes": {
+            "q1": 4293.0,
+            "median": 4296.0,
+            "q3": 4296.0
+          },
+          "p_to_a_bytes": {
+            "q1": 3930.0,
+            "median": 3930.0,
+            "q3": 3930.0
+          },
+          "a_to_p_bytes": {
+            "q1": 366.0,
+            "median": 366.0,
+            "q3": 366.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 2.06175,
+            "median": 2.3400499999999997,
+            "q3": 2.512175
+          },
+          "frame_bytes": {
+            "q1": 3607.0,
+            "median": 3610.5,
+            "q3": 3614.0
+          },
+          "p_to_a_bytes": {
+            "q1": 2552.0,
+            "median": 2555.5,
+            "q3": 2558.75
+          },
+          "a_to_p_bytes": {
+            "q1": 1051.5,
+            "median": 1056.0,
+            "q3": 1057.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    },
+    {
+      "n": 30,
+      "k": 2,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 437.45062499999995,
+            "median": 440.86469999999997,
+            "q3": 442.86407499999996
+          },
+          "frame_bytes": {
+            "q1": 5372.0,
+            "median": 5375.0,
+            "q3": 5375.0
+          },
+          "p_to_a_bytes": {
+            "q1": 5007.0,
+            "median": 5007.0,
+            "q3": 5007.0
+          },
+          "a_to_p_bytes": {
+            "q1": 368.0,
+            "median": 368.0,
+            "q3": 368.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 2.157075,
+            "median": 2.3489,
+            "q3": 2.5274
+          },
+          "frame_bytes": {
+            "q1": 3654.0,
+            "median": 3658.0,
+            "q3": 3661.75
+          },
+          "p_to_a_bytes": {
+            "q1": 2598.0,
+            "median": 2600.0,
+            "q3": 2604.75
+          },
+          "a_to_p_bytes": {
+            "q1": 1054.0,
+            "median": 1057.5,
+            "q3": 1060.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    },
+    {
+      "n": 100,
+      "k": 1,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 328.437375,
+            "median": 334.0172,
+            "q3": 339.219725
+          },
+          "frame_bytes": {
+            "q1": 4300.0,
+            "median": 4303.0,
+            "q3": 4303.0
+          },
+          "p_to_a_bytes": {
+            "q1": 3936.0,
+            "median": 3936.0,
+            "q3": 3936.0
+          },
+          "a_to_p_bytes": {
+            "q1": 367.0,
+            "median": 367.0,
+            "q3": 367.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 2.9973500000000004,
+            "median": 3.20165,
+            "q3": 3.39235
+          },
+          "frame_bytes": {
+            "q1": 7552.0,
+            "median": 7562.0,
+            "q3": 7568.75
+          },
+          "p_to_a_bytes": {
+            "q1": 4892.0,
+            "median": 4900.0,
+            "q3": 4904.75
+          },
+          "a_to_p_bytes": {
+            "q1": 2659.25,
+            "median": 2661.0,
+            "q3": 2666.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    },
+    {
+      "n": 100,
+      "k": 2,
+      "methods": {
+        "vira": {
+          "elapsed_ms": {
+            "q1": 467.674175,
+            "median": 472.00554999999997,
+            "q3": 474.35530000000006
+          },
+          "frame_bytes": {
+            "q1": 5379.0,
+            "median": 5382.0,
+            "q3": 5382.0
+          },
+          "p_to_a_bytes": {
+            "q1": 5013.0,
+            "median": 5013.0,
+            "q3": 5013.0
+          },
+          "a_to_p_bytes": {
+            "q1": 369.0,
+            "median": 369.0,
+            "q3": 369.0
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        },
+        "two_share": {
+          "elapsed_ms": {
+            "q1": 2.948975,
+            "median": 3.20365,
+            "q3": 3.3508250000000004
+          },
+          "frame_bytes": {
+            "q1": 7605.25,
+            "median": 7610.5,
+            "q3": 7619.0
+          },
+          "p_to_a_bytes": {
+            "q1": 4941.25,
+            "median": 4947.0,
+            "q3": 4953.0
+          },
+          "a_to_p_bytes": {
+            "q1": 2659.0,
+            "median": 2664.0,
+            "q3": 2670.5
+          },
+          "frame_count": {
+            "q1": 4.0,
+            "median": 4.0,
+            "q3": 4.0
+          },
+          "round_trips": {
+            "q1": 2.0,
+            "median": 2.0,
+            "q3": 2.0
+          }
+        }
+      }
+    }
+  ]
+}

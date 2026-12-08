@@ -1,0 +1,37 @@
+{
+  "units": {
+    "mae": "synthetic report units",
+    "share": "percent of normalized RPTD weight"
+  },
+  "conditions": {
+    "fixed_repetitions": 256,
+    "aggregate_tuning_repetitions": 64,
+    "tuned_test_repetitions": 128,
+    "sparse_audit_repetitions": 32,
+    "attack_rounds_inclusive": [
+      128,
+      319
+    ],
+    "recovery_rounds_inclusive": [
+      320,
+      511
+    ],
+    "sparse_audit_reference": "continuous"
+  },
+  "fixed": {
+    "Equal": 2.9584114708533655,
+    "Hold": 2.7635029458901186,
+    "History": 2.4423305197770557
+  },
+  "tuned": {
+    "Hold": 1.9669770174341366,
+    "Window": 1.9305768931401732,
+    "History": 1.9413693714736808
+  },
+  "rptd_share_pct": {
+    "first": 68.07555128514932,
+    "period_mean": 94.35880216291982,
+    "last": 96.02425859916102
+  },
+  "matched_recovery_rptd_mae": 0.20566227568055503
+}
