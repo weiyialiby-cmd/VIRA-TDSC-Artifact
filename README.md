@@ -16,7 +16,7 @@ python -B verify_release.py
 python -c "from pathlib import Path; Path('outputs').mkdir(exist_ok=True)"
 ```
 
-The verifier checks the released files against `MANIFEST.sha256` and inspects archive members. The `outputs/`, `runs/` and `local-data/` directories hold local material and are ignored by Git.
+The verifier checks the released files against `MANIFEST.sha256` and the identical `SHA256SUMS` inventory and inspects archive members. The `outputs/`, `runs/` and `local-data/` directories hold local material and are ignored by Git.
 
 ## Protected prototype
 
@@ -56,6 +56,14 @@ Regenerate Figures 1–5 and their supported TeX rows from the figure inputs and
 python -B plotting/render_paper_figures.py --output-dir outputs/figures
 ```
 
+## Field replay on partial device rosters
+
+The [field replay](deployment/field_partial_hours/README.md) ships all 96 seed traces, hourly inputs, uncertainty estimates and editable table inputs. Table 4 and Figure 2(a) use device-wise development hours and EPA NC publisher hours. The historical synchronous controls remain in [deployment/results](deployment/results/).
+
+```sh
+python -B deployment/field_partial_hours/verify_field_results.py
+```
+
 ## Public field datasets
 
 Download field data separately to the sibling directory `../vira-data/raw/`. Use the source files and directory layout in the [field replay guide](deployment/README.md). It identifies the study-specific publisher files or archive members, the expected SHA-256 digests where available, and the procedure to verify them before preparation or replay. Compressed member checks apply to the specified uncompressed member bytes. Follow each publisher's terms for the original data.
@@ -79,13 +87,13 @@ python -B deployment/run_deployment_m3_prototype_range.py --prepared-dir ../vira
 
 | Manuscript location | Result and reproduction entry |
 |---|---|
-| Table 4 | Three-site deployment replay and range alignment in [deployment](deployment/README.md) |
+| Table 4 and Fig. 2(a) | [Historical controls, uniform gates and primary Stage B figure data](deployment/field_partial_hours/README.md) |
 | Table 5 | 100-worker common drift in [simulations](simulations/README.md) |
 | Table 6 | Continuous-reference comparison from the common-drift run and outage and bias results from the [reference-regime scan](simulations/README.md) |
 | Table 7 | Protected sessions and single-report profiles in [crypto](crypto/REPRODUCTION.md) |
 | Appendix Table 9 | Post-lock P–A socket coordination and Two-share comparison in [crypto](crypto/REPRODUCTION.md) |
-| Appendix Table 10 | EPA NC publication thresholds and matched hours in [deployment](deployment/README.md) |
-| Appendix Table 11 | Observed quorums and four-device M3 drift at SensEURCity and CAIRSENSE. Both drift offsets (1.5τ and 1.1τ) use prototype admission on the encoded interval [0, 10000]. [Replay and archived results](deployment/README.md#appendix-table-11) |
+| Appendix Table 10 | [Shared and native audits, seven methods, and seed/day/week intervals](deployment/field_partial_hours/README.md) |
+| Appendix Table 11 | [Device availability and recovered hours](deployment/field_partial_hours/README.md) together with four-device M3 drift at SensEURCity and CAIRSENSE. Both drift offsets (1.5τ and 1.1τ) use prototype admission on the encoded interval [0, 10000]. [Replay and archived results](deployment/README.md#appendix-table-11) |
 | Appendix Table 12 | Fixed and tuned six-worker policy controls in [simulations](simulations/README.md) |
 | Appendix Table 13 | Audit-capacity replay in [simulations](simulations/README.md) |
 | Appendix Table 14 | Common-drift paired intervals in [simulations](simulations/README.md) |

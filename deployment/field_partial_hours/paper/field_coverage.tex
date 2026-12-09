@@ -1,0 +1,40 @@
+\begin{tabular}{@{}llrrrrrrr@{}}\toprule
+Site & Hour rule & 0 devices & 1 device & 2 devices & 3 devices & 4 devices & 5 devices & 6 devices\\
+\midrule
+SensEURCity & Original & 6/0 & 0/0 & 0/0 & 0/0 & 0/0 & 0/0 & 666/666\\
+SensEURCity & Independent & 0/0 & 0/0 & 0/0 & 0/0 & 0/0 & 5/5 & 667/666\\
+SensEURCity & Paired & 1/0 & 0/0 & 0/0 & 0/0 & 0/0 & 5/5 & 666/666\\
+CAIRSENSE & Original & 1493/0 & 0/0 & 0/0 & 0/0 & 0/0 & 0/0 & 1531/1531\\
+CAIRSENSE & Independent & 136/0 & 148/148 & 2/2 & 437/437 & 563/563 & 206/182 & 1532/1532\\
+CAIRSENSE & Paired & 160/0 & 148/148 & 2/2 & 437/437 & 563/563 & 182/182 & 1532/1532\\
+EPA NC & Publisher & 0/0 & 0/0 & 26/26 & 1990/1970 & -- & -- & --\\
+\bottomrule\end{tabular}
+\par\smallskip
+\begin{tabular}{@{}llrrrrrrrrrr@{}}\toprule
+Site & Slice & $n_{\min}$ & Publ./slice & Scored & Equal & Binary Hold & Graded Hold & History & $\mathrm{B}(1,1)$ & $\mathrm{B}(\frac12,\frac12)$ & RPTD\\
+\midrule
+SensEURCity & Control & 2/3 & 666/672 & 666 & 5.077 & 5.028 & 4.846 & -- & -- & -- & 5.364\\
+SensEURCity & Recovered 2--5 & 2/3 & 5/5 & 5 & 3.990 & 3.990 & 3.971 & 3.990 & 3.986 & 3.985 & 3.589\\
+SensEURCity & Original six & 2/3 & 666/666 & 666 & 5.077 & 5.034 & 4.880 & 5.041 & 5.078 & 5.079 & 5.364\\
+CAIRSENSE & Control & 2/3 & 1531/3024 & 1531 & 3.430 & 3.247 & 2.835 & -- & -- & -- & 2.771\\
+CAIRSENSE & Recovered 2--5 & 2 & 1208/1208 & 1184 & 2.542 & 2.507 & 2.440 & 2.504 & 2.520 & 2.528 & 2.685\\
+CAIRSENSE & Recovered 2--5 & 3 & 1206/1208 & 1182 & 2.542 & 2.507 & 2.439 & 2.504 & 2.520 & 2.528 & 2.686\\
+CAIRSENSE & Original six & 2 & 1531/1531 & 1531 & 3.430 & 3.234 & 2.816 & 3.159 & 3.300 & 3.302 & 2.848\\
+CAIRSENSE & Original six & 3 & 1531/1531 & 1531 & 3.430 & 3.234 & 2.816 & 3.159 & 3.299 & 3.302 & 2.848\\
+\bottomrule\end{tabular}
+\par\smallskip
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\multicolumn{7}{l}{\textit{Four-device drift, quorum 2. Common/planned seed-hours and MAE ($\mu$g/m$^3$)}}\\
+Site (shift, offset in $\mu$g/m$^3$) & Seed-hours & Equal & RPTD & Beta-Rate & Binary Hold & History\\
+SensEURCity ($1.5\tau$, $+55.13$) & 7126/7168 & 33.054 & 39.987 & 28.916 & 6.567 & 6.806\\
+CAIRSENSE ($1.5\tau$, $+25.65$) & 10641/32256 & 12.405 & 19.568 & 10.431 & 6.521 & 6.212\\
+SensEURCity ($1.1\tau$, $+40.43$) & 7126/7168 & 23.390 & 29.040 & 21.729 & 15.471 & 13.615\\
+CAIRSENSE ($1.1\tau$, $+18.81$) & 10656/32256 & 8.376 & 14.834 & 7.643 & 6.327 & 6.013\\
+\midrule
+\multicolumn{7}{l}{\textit{History minus comparator, paired mean difference [95\% Student interval] in $\mu$g/m$^3$}}\\
+Site (shift) & \multicolumn{2}{r}{Equal} & \multicolumn{2}{r}{RPTD} & \multicolumn{2}{r}{Beta-Rate}\\
+SensEURCity ($1.5\tau$) & \multicolumn{2}{r}{$-26.248\;[-26.662,-25.834]$} & \multicolumn{2}{r}{$-33.181\;[-40.860,-25.501]$} & \multicolumn{2}{r}{$-22.110\;[-22.563,-21.657]$}\\
+CAIRSENSE ($1.5\tau$) & \multicolumn{2}{r}{$-6.193\;[-6.518,-5.868]$} & \multicolumn{2}{r}{$-13.356\;[-16.786,-9.925]$} & \multicolumn{2}{r}{$-4.219\;[-4.550,-3.887]$}\\
+SensEURCity ($1.1\tau$) & \multicolumn{2}{r}{$-9.775\;[-10.345,-9.206]$} & \multicolumn{2}{r}{$-15.425\;[-20.798,-10.052]$} & \multicolumn{2}{r}{$-8.115\;[-8.639,-7.591]$}\\
+CAIRSENSE ($1.1\tau$) & \multicolumn{2}{r}{$-2.363\;[-2.637,-2.089]$} & \multicolumn{2}{r}{$-8.820\;[-11.139,-6.502]$} & \multicolumn{2}{r}{$-1.630\;[-1.838,-1.421]$}\\
+\bottomrule\end{tabular}

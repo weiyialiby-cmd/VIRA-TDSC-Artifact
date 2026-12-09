@@ -1,0 +1,28 @@
+{
+  "stage": "B",
+  "quorum": 2,
+  "slice": "all",
+  "metric": "common_mae",
+  "unit": "micrograms per cubic metre",
+  "method_metrics_sha256": "fc725bc4200c63e0c2299e4ce7b080f069106fe92af688e5a1a33c9ed3b12f42",
+  "by_site": {
+    "senseurcity": {
+      "Equal": 5.069053995609485,
+      "BinaryHold": 5.025799678374483,
+      "GradedHold": 4.873512387821221,
+      "RPTD1000": 5.351141459365357
+    },
+    "cairsense": {
+      "Equal": 3.0414885971139984,
+      "BinaryHold": 2.9159760581561898,
+      "GradedHold": 2.651286987636324,
+      "RPTD1000": 2.777808555550693
+    },
+    "epa_nc": {
+      "Equal": 5.062951736806947,
+      "BinaryHold": 5.020140287446197,
+      "GradedHold": 5.009553043691259,
+      "RPTD1000": 4.878253707318752
+    }
+  }
+}

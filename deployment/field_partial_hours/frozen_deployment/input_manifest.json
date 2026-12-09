@@ -1,0 +1,93 @@
+{
+  "digest_scheme": "SHA-256 of exact uncompressed source member bytes; for prepared inputs use canonical JSON (UTF-8, keys sorted, separators comma and colon, non-finite values forbidden).",
+  "sources": {
+    "senseurcity": {
+      "name": "SensEURCity v3.0.0",
+      "record": "https://doi.org/10.5281/zenodo.17858205",
+      "archive": "senseurcity_data_v03.zip",
+      "members": [
+        {
+          "name": "dataset/Antwerp_402723.csv",
+          "device": "402723",
+          "uncompressed_bytes": 317033672,
+          "sha256": "bad856d2bf458435ae5088c80040812cc5473fdd243eb9e78f2f954f2c3cd85f"
+        },
+        {
+          "name": "dataset/Antwerp_402B00.csv",
+          "device": "402B00",
+          "uncompressed_bytes": 291690029,
+          "sha256": "5562b4a102278d675b0f21577bd40728d29510e00dd6fa4bf055824be6ddd44f"
+        },
+        {
+          "name": "dataset/Antwerp_4043A7.csv",
+          "device": "4043A7",
+          "uncompressed_bytes": 341556593,
+          "sha256": "8eb6609a10cb77d9279cbbd1e6ff68ae776a22dd950eee5867856453a475d64b"
+        },
+        {
+          "name": "dataset/Antwerp_4043AE.csv",
+          "device": "4043AE",
+          "uncompressed_bytes": 326571876,
+          "sha256": "c1fc5411857f096090992d2112465894bee2bc3ec244b98e70c6d19bf06a5ff8"
+        },
+        {
+          "name": "dataset/Antwerp_4043B1.csv",
+          "device": "4043B1",
+          "uncompressed_bytes": 418873117,
+          "sha256": "c2885c3bf6f094101a2ed9633a431ec55f399c78d37f24623d34567a4a5154a5"
+        },
+        {
+          "name": "dataset/Antwerp_4047CD.csv",
+          "device": "4047CD",
+          "uncompressed_bytes": 315704240,
+          "sha256": "cce497c865b8da7a7ef0ae7bf214b0a7e8f77af52eb24e3620a37c1c7b640df0"
+        }
+      ]
+    },
+    "cairsense": {
+      "name": "CAIRSENSE Denver CAMP",
+      "record": "https://doi.org/10.23719/1411532",
+      "catalog": "https://catalog.data.gov/dataset/cairsense-denver",
+      "archive": "CAIRSENSE_DataFiles.xlsx",
+      "members": [
+        {
+          "name": "xl/sharedStrings.xml",
+          "sha256": "df73e00bbe88b1720e406c6c229540b3d489e941421f7c4ef528ff2b98c1f749",
+          "uncompressed_bytes": 2274
+        },
+        {
+          "name": "xl/worksheets/sheet3.xml",
+          "worksheet": "AirAssure",
+          "sha256": "fd7cc2fea35e36537f489b40149ea4656e7b78e413c82b1e6022594eb162c40e",
+          "uncompressed_bytes": 65938914
+        },
+        {
+          "name": "xl/worksheets/sheet8.xml",
+          "worksheet": "OPCPMF",
+          "sha256": "721a76820a0dd701247c0617e6e2050f2c97d8daeb725e6811f503d480a4f43b",
+          "uncompressed_bytes": 64151584
+        }
+      ]
+    },
+    "epa_nc": {
+      "name": "Dataset Long term performance of six air sensors across the United States",
+      "record": "https://doi.org/10.5281/zenodo.14852865",
+      "file": "Aeroqual_AQY_NC_1_hour_bdate190801_edate210101_220617.csv",
+      "sha256": "d85c7edec607f42b561ba3676504582275e2e7c9c5465e093077fa7a405c9536",
+      "bytes": 3891423,
+      "publisher_record": "https://doi.org/10.23719/1531918",
+      "catalog": "https://catalog.data.gov/dataset/dataset-long-term-performance-of-six-air-sensors-across-the-united-states",
+      "archive": "EPAAirQualitySensorLongTermPerformance.zip",
+      "archive_member": "All raw/Hourly/Aeroqual_AQY_NC_1_hour_bdate190801_edate210101_220617.csv"
+    }
+  },
+  "prepared_sha256": {
+    "senseurcity/offline_hourly_inputs.json": "0d711e3d508774edb5e5b443366f43457c0382f30776fc7f5a89d3c57ed8dd52",
+    "senseurcity/calibration.json": "11a3e9aa54cd46075377a8ff6f2a09dffc2fe019faecbbac3228a9f3211415f0",
+    "cairsense/hourly_inputs.json": "7b065e3c1528644502d886895cde02d9fbca49750c67ba57608c182acb6bb09b",
+    "cairsense/calibration_hours.json": "45dd1ff4b04b1e21fc294bb7f30751a2234288fade4a8c58572b26b5565644fd",
+    "cairsense/calibration.json": "74e23d5e666bf9c6f7ab79968c55b94267c57c338a981628dab886c2c6b09405",
+    "epa_nc/publisher_hours.json": "a0867e7dd8696f0816aae5f425caa222445f4a9407b8e7c3d5a9ab8047920842",
+    "cairsense/hour_quality.json": "1b961cc5e7afb68c81cc262e797f525373c9b5f229724f659f79f2f46e0391e5"
+  }
+}

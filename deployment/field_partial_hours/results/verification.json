@@ -1,0 +1,55 @@
+{
+  "exact_table4_seed_method_maes": 384,
+  "exact_table4_displayed_maes": 12,
+  "exact_table4_displayed_percent_changes": 6,
+  "appendix10_seed_feedback_rows": 128,
+  "appendix11_observed_rows": 4,
+  "cairsense_old_three_to_five_recovered": 1182,
+  "cairsense_old_exactly_two_recovered_q2": 2,
+  "cairsense_new_publishable_without_reference": 24,
+  "primary_quorums": {
+    "senseurcity": [
+      [
+        672,
+        671
+      ],
+      [
+        672,
+        671
+      ],
+      3
+    ],
+    "cairsense": [
+      [
+        2740,
+        2716
+      ],
+      [
+        2738,
+        2714
+      ],
+      4
+    ],
+    "epa_nc": [
+      [
+        2016,
+        1996
+      ],
+      [
+        1990,
+        1970
+      ],
+      0
+    ]
+  },
+  "raw_seed_files": 96,
+  "raw_trace_rows": 1720320,
+  "checked_audit_calendars": 832,
+  "verified_all_hour_seed_maes": 5248,
+  "checked_seed_contrasts": 538,
+  "period_rows": 3574,
+  "checked_block_contrasts": 1076,
+  "bootstrap_resamples": 10000,
+  "identical_files_across_two_executions": 111,
+  "regenerated_files": 110
+}

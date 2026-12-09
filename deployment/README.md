@@ -1,14 +1,14 @@
 # Deployment replay
 
-The Python 3.12 standard library is sufficient for this directory. Run the following commands from the artifact root. The numerical replay operates offline on provider files you place outside the checkout.
+The historical control scripts use the Python 3.12 standard library. The [current field replay](field_partial_hours/README.md) also uses NumPy and pandas from the repository requirements. Run the following commands from the artifact root. The numerical replay operates offline on provider files you place outside the checkout.
 
-## Verify the archived paper tables
+## Verify the historical synchronous controls
 
 ```sh
 python -B deployment/verify_deployment_results.py
 ```
 
-This command recalculates reported values and seed-paired intervals from the released per-seed records, then checks the JSON summary and displayed rows for the two prototype M3 panels alongside Table 4 and Appendix Table 10. Add `--output-dir ../vira-data/verified-rows` to write the verified LaTeX rows to a new directory. The original field comparisons remain available in [results/](results/).
+This command recalculates reported values and seed-paired intervals from the released per-seed records, then checks the JSON summary and displayed rows for the two prototype M3 panels alongside the original four-method Table 4 and historical EPA quorum rows. Add `--output-dir ../vira-data/verified-rows` to write the verified LaTeX rows to a new directory. The original field comparisons remain available in [results/](results/).
 
 ## Obtain the provider files
 
@@ -22,7 +22,7 @@ Download each file from its source and use the following names in `../vira-data/
 
 For EPA NC, use the raw Zenodo deposit and extract `All raw/Hourly/Aeroqual_AQY_NC_1_hour_bdate190801_edate210101_220617.csv` from `EPAAirQualitySensorLongTermPerformance.zip`. The EPA catalog also links a separate ZIP of processed figure data.
 
-The preparation script automatically compares SHA-256 digests and byte lengths with [input_manifest.json](input_manifest.json). For manual verification, hash the exact file bytes of the EPA CSV, the six listed uncompressed Antwerp members of the ZIP, and the three listed uncompressed XML members of the XLSX. The member digests refer to the input data used by the replay and are independent of compression settings. For example, run `sha256sum <filename>` on a file or on an extracted member. On PowerShell, use `Get-FileHash -Algorithm SHA256 -LiteralPath <filename>`. For prepared inputs, the digest covers the UTF-8 JSON value serialized with sorted keys, compact separators and finite values. The published artifact ships aggregate results; sensor inputs and prepared hourly records stay in the external data directory.
+The preparation script automatically compares SHA-256 digests and byte lengths with [input_manifest.json](input_manifest.json). For manual verification, hash the exact file bytes of the EPA CSV, the six listed uncompressed Antwerp members of the ZIP, and the three listed uncompressed XML members of the XLSX. The member digests refer to the input data used by the replay and are independent of compression settings. For example, run `sha256sum <filename>` on a file or on an extracted member. On PowerShell, use `Get-FileHash -Algorithm SHA256 -LiteralPath <filename>`. For prepared inputs, the digest covers the UTF-8 JSON value serialized with sorted keys, compact separators and finite values. The publisher minute archives remain external. The [field replay inputs](field_partial_hours/data/) include the device-wise, paired-minute and control hours used in the manuscript.
 
 ## Reproduce the site replays
 
@@ -34,10 +34,12 @@ python -B deployment/replay_epa_holds.py --prepared-dir ../vira-data/prepared --
 
 - `prepare_inputs.py` reproduces the hourly alignment and calibration with the frozen coverage and quality rules. SensEURCity preparation streams all six selected members and may take several minutes. Pass `--site senseurcity`, `--site cairsense` or `--site epa_nc` to prepare one site at a time. Each site is written after both source and prepared digests verify.
 - `check_deployment_range_alignment.py` computes Table 4 at the prototype's integer admission interval `[0, 10000]` with `Q_y = 100` (0–100.00 µg/m³) and computes the deltas from the wider historical replay. It rejects reports outside the interval before applying the hourly quorum. It reports counts, support, publication rates, means and paired intervals. It accepts the same `--site` selectors as preparation.
-- `replay_epa_holds.py` reproduces the EPA NC quorum rows in Appendix Table 10. Graded Hold runs in the numerical replay. The live protocol implements binary feedback.
+- `replay_epa_holds.py` reproduces the historical EPA NC quorum comparison. The current manuscript shows both EPA quorums in Table 4. Graded Hold runs in the numerical replay. The live protocol implements binary feedback.
 - Each `--output` path must be a new file. Omitting it writes aggregate JSON to standard output.
 
 ## Appendix Table 11
+
+The revised availability and recovered-hour panels come from the [device-wise replay](field_partial_hours/README.md). The drift panels retain the synchronous inputs described below.
 
 The observed quorum rows and both four-device drift panels use the prototype's closed encoded interval [0, 10000], equivalent to 0–100.00 µg/m³ at a reading scale of 100. Each present target report receives its full shift before encoding. Admission rejects out-of-range codes before the quorum and lock. The drift replay releases when at least two of the six devices have admitted reports and audits up to two devices every fourth natural hour. Each audited policy selects from its own lock. RPTD sees only admitted reports.
 

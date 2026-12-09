@@ -1,3 +1,5 @@
 cryptography>=45,<51
 matplotlib>=3.7,<4
+numpy==2.3.5
+pandas==3.0.1
 

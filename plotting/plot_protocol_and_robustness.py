@@ -135,7 +135,7 @@ def protocol_flow(zh):
 
 
 def robustness_figure(data, zh):
-    """Draw site-reference errors and offline-estimator MAEs with the appendix averaging rules."""
+    """Plot the archived deployment and replay MAEs with shared series keys and titles below each panel."""
     choose = lambda en, cn: cn if zh else en
     fig, axes = plt.subplots(2, 2, figsize=(7.12, 4.42))
     fig.subplots_adjust(left=.085, right=.985, bottom=.126, top=.835, hspace=.77, wspace=.275)
@@ -170,20 +170,20 @@ def robustness_figure(data, zh):
         ax.set_xticks(range(len(groups)), groups)
         ax.set_xlim(-.52, len(groups) - .48)
 
-    def finish(ax, ymax, ticks, ylabel, note, caption):
-        """Reserve separate space above the data for the boxed finding and below for the panel title."""
+    def finish(ax, ymax, ticks, ylabel, caption):
+        """Set the metric scale and place the panel title below the tick labels."""
         ax.set_ylim(0, ymax)
         ax.set_yticks(ticks)
         ax.set_ylabel(ylabel, fontsize=7.55, labelpad=2.8)
-        ax.text(.034, .947, note, transform=ax.transAxes, ha="left", va="top", fontsize=7.0,
-                bbox={"facecolor": "white", "edgecolor": EDGE, "linewidth": .65, "pad": 2.0}, zorder=5)
         ax.text(.5, -.303, caption, transform=ax.transAxes, ha="center", va="top", fontsize=8.15, weight="bold")
 
-    fields = data["deployment_MAE_micrograms_per_cubic_metre"]
+    # The legacy payload also supplies panels (b--d) and the original table rows.
+    # The English field panel reads the same Stage B means as the current Table 4.
+    fields = data["deployment_MAE_micrograms_per_cubic_metre"] if zh else json.loads(
+        (SCRIPTS.parent / "deployment/field_partial_hours/paper/field_figure_values.json").read_bytes())["by_site"]
     bars(a, ("SensEURCity", "CAIRSENSE", "EPA NC"), FIELD_METHODS, [fields[site] for site in SITES])
-    finish(a, 7.8, (0, 2, 4, 6), choose("MAE (µg/m³)", "MAE（µg/m³）"),
-           choose("Binary Hold improves on equal at all sites", "三站均为二值 Hold 误差低于等权"),
-           choose("(a) MAE against each site instrument", "(a) 各站发布值与本站参考仪器的误差"))
+    finish(a, 6, (0, 2, 4, 6), choose("MAE (µg/m³)", "MAE（µg/m³）"),
+           choose("(a) MAE against each site instrument (quorum 2)", "(a) 各站发布值与本站参考仪器的误差"))
 
     ref = data["simulated_reference_MAE"]
     groups = (choose("Wrong ref. · 6 workers\nRounds 8–11", "错误参考 · 6 人\n第 8–11 轮"),
@@ -193,15 +193,14 @@ def robustness_figure(data, zh):
         b.text(bar.get_x() + bar.get_width()/2, bar.get_height() + .13, f"{bar.get_height():.3f}",
                ha="center", va="bottom", fontsize=7.05)
     synth = choose("MAE (report units)", "MAE（报告单位）")
-    finish(b, 8.65, (0, 2, 4, 6, 8), synth, choose("History has lower MAE in both windows", "两组时段的 History 聚合误差均较低"),
+    finish(b, 7.2, (0, 2, 4, 6), synth,
            choose("(b) Direct reference versus aggregate", "(b) 直接发布参考与群体聚合"))
 
     cells = data["backend_cell_MAE"]
     by_bias = [{method: mean(cells[bias][r][method] for r in REFERENCES) for method in BACKENDS} for bias in BIAS]
     groups = choose(("None", "Persistent", "Periodic", "Delayed"), ("无偏差", "持续", "周期", "延迟"))
     bars(c, groups, BACKENDS, by_bias, .80)
-    finish(c, 1.78, (0, .4, .8, 1.2, 1.6), synth,
-           choose("Median has the lowest MAE in all four patterns", "四类偏差下中位数误差均最低"),
+    finish(c, 1.45, (0, .4, .8, 1.2), synth,
            choose("(c) Six-worker offline replay by bias pattern", "(c) 六人离线数值回放：按偏移类型"))
 
     overall = [mean(row[key] for row in by_bias) for key in BACKENDS]
@@ -210,8 +209,7 @@ def robustness_figure(data, zh):
         d.bar(i, val, .60, fc=color, ec=EDGE, hatch=hatch, lw=.65, zorder=3)
         d.text(i, val + .026, f"{val:.3f}", fontsize=7.15, ha="center", va="bottom")
     d.set(xlim=(-.53, 4.53), xticks=range(5), xticklabels=("RPTD", "VIRA-\nLinear", "VIRA-\nRobust", "Equal-\nRobust", choose("Median","中位数")))
-    finish(d, 1.32, (0, .3, .6, .9, 1.2), synth,
-           choose("Clipping lowers MAE at fixed weights", "历史权重相同时，裁剪降低误差"),
+    finish(d, 1.06, (0, .3, .6, .9), synth,
            choose("(d) Offline replay across 12 conditions", "(d) 六人离线数值回放：12 个条件等权"))
     return fig
 
@@ -255,6 +253,8 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     if not args.robustness_only:
         write_table_rows(data, args.output_dir)
+        current_table = SCRIPTS.parent / "deployment/field_partial_hours/paper/field_table4.tex"
+        (args.output_dir/"field_table4.tex").write_bytes(current_table.read_bytes())
     for zh in {"en": (False,), "zh": (True,), "both": (False, True)}[args.language]:
         suffix = "_zh" if zh else ""
         set_fonts(zh)

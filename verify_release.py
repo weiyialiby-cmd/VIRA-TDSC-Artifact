@@ -20,13 +20,14 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = "MANIFEST.sha256"
+MANIFEST_NAMES = (MANIFEST, "SHA256SUMS")
 MAX_FILE_BYTES = 128 * 1024 * 1024
 MAX_ARCHIVE_DEPTH = 4
 MAX_ARCHIVE_MEMBERS = 2500
 LOCAL_ROOTS = {".git", ".venv", "local-data", "outputs", "runs"}
 TEXT_SUFFIXES = {".py", ".md", ".txt", ".tex", ".csv", ".tsv", ".json", ".jsonl", ".sha256",
                  ".toml", ".yaml", ".yml", ".cff", ".cfg", ".ini"}
-TEXT_FILENAMES = {".gitignore", ".gitattributes", "LICENSE"}
+TEXT_FILENAMES = {".gitignore", ".gitattributes", "LICENSE", "SHA256SUMS"}
 EXCLUDED_NAME = re.compile(
     r"(?:^|[._-])(?:__pycache__|pycache|\.pytest_cache|draft|scratch|review_report|peer_review|"
     r"reviewer_report|pre_review|notes|secrets?)(?:$|[._-])|审稿|评审|草稿|复审|审查报告",
@@ -131,7 +132,7 @@ def scan_release():
     counts = Counter()
     for file in sorted(ROOT.rglob("*")):
         relative = PurePosixPath(file.relative_to(ROOT).as_posix())
-        if relative.parts[0] in LOCAL_ROOTS or str(relative) == MANIFEST:
+        if relative.parts[0] in LOCAL_ROOTS or str(relative) in MANIFEST_NAMES:
             continue
         if file.is_symlink():
             issues.append((str(relative), "symbolic link"))
@@ -158,11 +159,12 @@ def main():
     args = parser.parse_args()
     hashes, counts, issues = scan_release()
     expected = "".join(f"{digest}  {name}\n" for name, digest in sorted(hashes.items()))
-    path = ROOT / MANIFEST
-    if args.write_manifest and not issues:
-        path.write_text(expected, encoding="utf-8", newline="\n")
-    elif not path.is_file() or path.read_text(encoding="utf-8") != expected:
-        issues.append((MANIFEST, "missing or different release manifest"))
+    for name in MANIFEST_NAMES:
+        path = ROOT / name
+        if args.write_manifest and not issues:
+            path.write_text(expected, encoding="utf-8", newline="\n")
+        elif not path.is_file() or path.read_text(encoding="utf-8") != expected:
+            issues.append((name, "missing or different release manifest"))
     print(json.dumps({"counts": dict(counts), "issues": issues, "passed": not issues}, indent=2))
     return int(bool(issues))
 
