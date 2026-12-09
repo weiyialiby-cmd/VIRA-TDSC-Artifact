@@ -14,6 +14,8 @@ python -B crypto/run_online_profile.py session runs/protected-session
 
 Table 7's per-report benchmark covers three warm-ups and 36 measured submissions. `session` runs six synthetic all-present rounds with six workers in separate worker, platform and audit processes and checks the resulting transcript independently. The original Windows resource-guarded Table 7 schedule, including 6- and 30-worker sessions, is available as `python -B crypto/run_online_profile.py scale runs/protected-scale`. Use `scale6` or `scale30` to reproduce one size. Measured latency and resource use depend on the host.
 
+For the six full 100-worker sessions in Table 7, follow the [100-worker guide](n100_scale/README.md). The archived check below reads the recorded outcomes and reconstructs session medians and round prefixes. The Windows driver requires an explicit measurement switch and writes under `runs/n100_scale/`.
+
 Run the post-lock P–A and Two-share comparison behind Appendix Table 9 with either the complete measured matrix or an untimed correctness smoke test.
 
 ```sh
@@ -27,6 +29,7 @@ The complete matrix uses 6, 30 and 100 synthetic participants, one or two audits
 
 ```sh
 python -B crypto/check_online_results.py
+python -B crypto/n100_scale/verify_n100.py
 python -B crypto/bench_pa_results.py --raw crypto/measurements/pa_twoshare_raw.json --output-dir runs/table9
 ```
 

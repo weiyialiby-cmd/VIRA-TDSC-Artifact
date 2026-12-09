@@ -1,5 +1,7 @@
 # Preserve the byte digests in MANIFEST.sha256 on every platform.
 * -text
+# The measured Windows session JSON retains CRLF for the original transcript hashes.
+crypto/n100_scale/evidence/n100_*/*.json whitespace=cr-at-eol
 *.zip binary
 *.gz binary
 

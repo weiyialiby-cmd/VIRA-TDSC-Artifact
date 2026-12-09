@@ -20,6 +20,15 @@ The verifier checks the released files against `MANIFEST.sha256` and the identic
 
 ## Protected prototype
 
+Check the six archived full 100-worker sessions and reproduce the Table 7 medians and Figure 5 inputs without starting any protocol processes.
+
+```sh
+python -B crypto/n100_scale/verify_n100.py
+python -B plotting/plot_prototype_costs.py --language en --output-dir outputs/figures
+```
+
+The [100-worker guide](crypto/n100_scale/README.md) describes the compact evidence, the separate inventory of 1,298 original files, full transcript checks and the Windows runner. Each six-round session includes worker proofs, platform admission and two audits per round.
+
 Run the P-256/Fischlin single-report profile with three warm-ups and 36 measured reports. Use a new result path.
 
 ```sh
@@ -38,7 +47,7 @@ Run the post-lock P–A comparison against Two-share with one audit and one tria
 python -B crypto/bench_pa_twoshare_vs_vira.py --output-dir outputs/pa-socket --sizes 6 --audit-counts 1 --warmups 0 --measurements 1
 ```
 
-The [cryptography instructions](crypto/REPRODUCTION.md) describe the full timing matrix, output fields, and archived measurement checks. Timings vary with the host. Session and socket traces generated locally should stay under `outputs/`.
+The [cryptography instructions](crypto/REPRODUCTION.md) describe the full timing matrix, output fields, and archived measurement checks. Timings vary with the host. Keep generated traces under `outputs/` or `runs/`.
 
 ## Numerical reproduction and figures
 
@@ -90,7 +99,7 @@ python -B deployment/run_deployment_m3_prototype_range.py --prepared-dir ../vira
 | Table 4 and Fig. 2(a) | [Historical controls, uniform gates and primary Stage B figure data](deployment/field_partial_hours/README.md) |
 | Table 5 | 100-worker common drift in [simulations](simulations/README.md) |
 | Table 6 | Continuous-reference comparison from the common-drift run and outage and bias results from the [reference-regime scan](simulations/README.md) |
-| Table 7 | Protected sessions and single-report profiles in [crypto](crypto/REPRODUCTION.md) |
+| Table 7 and Figure 5 | [6- and 30-worker sessions and single-report profiles](crypto/REPRODUCTION.md) and [100-worker sessions and cumulative costs](crypto/n100_scale/README.md) |
 | Appendix Table 9 | Post-lock P–A socket coordination and Two-share comparison in [crypto](crypto/REPRODUCTION.md) |
 | Appendix Table 10 | [Shared and native audits, seven methods, and seed/day/week intervals](deployment/field_partial_hours/README.md) |
 | Appendix Table 11 | [Device availability and recovered hours](deployment/field_partial_hours/README.md) together with four-device M3 drift at SensEURCity and CAIRSENSE. Both drift offsets (1.5τ and 1.1τ) use prototype admission on the encoded interval [0, 10000]. [Replay and archived results](deployment/README.md#appendix-table-11) |

@@ -1,0 +1,1283 @@
+{
+  "session": "n100_A-History_r2",
+  "task": "VIRA-SCALE-20261110-n100-r2",
+  "roles": [
+    {
+      "role": "worker_0",
+      "error": null,
+      "file": "worker_0.json"
+    },
+    {
+      "role": "worker_1",
+      "error": null,
+      "file": "worker_1.json"
+    },
+    {
+      "role": "worker_2",
+      "error": null,
+      "file": "worker_2.json"
+    },
+    {
+      "role": "worker_3",
+      "error": null,
+      "file": "worker_3.json"
+    },
+    {
+      "role": "worker_4",
+      "error": null,
+      "file": "worker_4.json"
+    },
+    {
+      "role": "worker_5",
+      "error": null,
+      "file": "worker_5.json"
+    },
+    {
+      "role": "worker_6",
+      "error": null,
+      "file": "worker_6.json"
+    },
+    {
+      "role": "worker_7",
+      "error": null,
+      "file": "worker_7.json"
+    },
+    {
+      "role": "worker_8",
+      "error": null,
+      "file": "worker_8.json"
+    },
+    {
+      "role": "worker_9",
+      "error": null,
+      "file": "worker_9.json"
+    },
+    {
+      "role": "worker_10",
+      "error": null,
+      "file": "worker_10.json"
+    },
+    {
+      "role": "worker_11",
+      "error": null,
+      "file": "worker_11.json"
+    },
+    {
+      "role": "worker_12",
+      "error": null,
+      "file": "worker_12.json"
+    },
+    {
+      "role": "worker_13",
+      "error": null,
+      "file": "worker_13.json"
+    },
+    {
+      "role": "worker_14",
+      "error": null,
+      "file": "worker_14.json"
+    },
+    {
+      "role": "worker_15",
+      "error": null,
+      "file": "worker_15.json"
+    },
+    {
+      "role": "worker_16",
+      "error": null,
+      "file": "worker_16.json"
+    },
+    {
+      "role": "worker_17",
+      "error": null,
+      "file": "worker_17.json"
+    },
+    {
+      "role": "worker_18",
+      "error": null,
+      "file": "worker_18.json"
+    },
+    {
+      "role": "worker_19",
+      "error": null,
+      "file": "worker_19.json"
+    },
+    {
+      "role": "worker_20",
+      "error": null,
+      "file": "worker_20.json"
+    },
+    {
+      "role": "worker_21",
+      "error": null,
+      "file": "worker_21.json"
+    },
+    {
+      "role": "worker_23",
+      "error": null,
+      "file": "worker_23.json"
+    },
+    {
+      "role": "worker_22",
+      "error": null,
+      "file": "worker_22.json"
+    },
+    {
+      "role": "worker_24",
+      "error": null,
+      "file": "worker_24.json"
+    },
+    {
+      "role": "worker_25",
+      "error": null,
+      "file": "worker_25.json"
+    },
+    {
+      "role": "worker_26",
+      "error": null,
+      "file": "worker_26.json"
+    },
+    {
+      "role": "worker_27",
+      "error": null,
+      "file": "worker_27.json"
+    },
+    {
+      "role": "worker_28",
+      "error": null,
+      "file": "worker_28.json"
+    },
+    {
+      "role": "worker_29",
+      "error": null,
+      "file": "worker_29.json"
+    },
+    {
+      "role": "worker_30",
+      "error": null,
+      "file": "worker_30.json"
+    },
+    {
+      "role": "worker_31",
+      "error": null,
+      "file": "worker_31.json"
+    },
+    {
+      "role": "worker_32",
+      "error": null,
+      "file": "worker_32.json"
+    },
+    {
+      "role": "worker_33",
+      "error": null,
+      "file": "worker_33.json"
+    },
+    {
+      "role": "worker_34",
+      "error": null,
+      "file": "worker_34.json"
+    },
+    {
+      "role": "worker_35",
+      "error": null,
+      "file": "worker_35.json"
+    },
+    {
+      "role": "worker_36",
+      "error": null,
+      "file": "worker_36.json"
+    },
+    {
+      "role": "worker_37",
+      "error": null,
+      "file": "worker_37.json"
+    },
+    {
+      "role": "worker_39",
+      "error": null,
+      "file": "worker_39.json"
+    },
+    {
+      "role": "worker_38",
+      "error": null,
+      "file": "worker_38.json"
+    },
+    {
+      "role": "worker_40",
+      "error": null,
+      "file": "worker_40.json"
+    },
+    {
+      "role": "worker_41",
+      "error": null,
+      "file": "worker_41.json"
+    },
+    {
+      "role": "worker_45",
+      "error": null,
+      "file": "worker_45.json"
+    },
+    {
+      "role": "worker_51",
+      "error": null,
+      "file": "worker_51.json"
+    },
+    {
+      "role": "worker_48",
+      "error": null,
+      "file": "worker_48.json"
+    },
+    {
+      "role": "worker_47",
+      "error": null,
+      "file": "worker_47.json"
+    },
+    {
+      "role": "worker_44",
+      "error": null,
+      "file": "worker_44.json"
+    },
+    {
+      "role": "worker_49",
+      "error": null,
+      "file": "worker_49.json"
+    },
+    {
+      "role": "worker_46",
+      "error": null,
+      "file": "worker_46.json"
+    },
+    {
+      "role": "worker_53",
+      "error": null,
+      "file": "worker_53.json"
+    },
+    {
+      "role": "worker_55",
+      "error": null,
+      "file": "worker_55.json"
+    },
+    {
+      "role": "worker_59",
+      "error": null,
+      "file": "worker_59.json"
+    },
+    {
+      "role": "worker_58",
+      "error": null,
+      "file": "worker_58.json"
+    },
+    {
+      "role": "worker_57",
+      "error": null,
+      "file": "worker_57.json"
+    },
+    {
+      "role": "worker_60",
+      "error": null,
+      "file": "worker_60.json"
+    },
+    {
+      "role": "worker_56",
+      "error": null,
+      "file": "worker_56.json"
+    },
+    {
+      "role": "worker_54",
+      "error": null,
+      "file": "worker_54.json"
+    },
+    {
+      "role": "worker_62",
+      "error": null,
+      "file": "worker_62.json"
+    },
+    {
+      "role": "worker_52",
+      "error": null,
+      "file": "worker_52.json"
+    },
+    {
+      "role": "worker_63",
+      "error": null,
+      "file": "worker_63.json"
+    },
+    {
+      "role": "worker_64",
+      "error": null,
+      "file": "worker_64.json"
+    },
+    {
+      "role": "worker_61",
+      "error": null,
+      "file": "worker_61.json"
+    },
+    {
+      "role": "worker_70",
+      "error": null,
+      "file": "worker_70.json"
+    },
+    {
+      "role": "worker_67",
+      "error": null,
+      "file": "worker_67.json"
+    },
+    {
+      "role": "worker_50",
+      "error": null,
+      "file": "worker_50.json"
+    },
+    {
+      "role": "worker_69",
+      "error": null,
+      "file": "worker_69.json"
+    },
+    {
+      "role": "worker_42",
+      "error": null,
+      "file": "worker_42.json"
+    },
+    {
+      "role": "worker_43",
+      "error": null,
+      "file": "worker_43.json"
+    },
+    {
+      "role": "worker_65",
+      "error": null,
+      "file": "worker_65.json"
+    },
+    {
+      "role": "worker_77",
+      "error": null,
+      "file": "worker_77.json"
+    },
+    {
+      "role": "worker_80",
+      "error": null,
+      "file": "worker_80.json"
+    },
+    {
+      "role": "worker_75",
+      "error": null,
+      "file": "worker_75.json"
+    },
+    {
+      "role": "worker_66",
+      "error": null,
+      "file": "worker_66.json"
+    },
+    {
+      "role": "worker_73",
+      "error": null,
+      "file": "worker_73.json"
+    },
+    {
+      "role": "worker_89",
+      "error": null,
+      "file": "worker_89.json"
+    },
+    {
+      "role": "worker_68",
+      "error": null,
+      "file": "worker_68.json"
+    },
+    {
+      "role": "worker_79",
+      "error": null,
+      "file": "worker_79.json"
+    },
+    {
+      "role": "worker_76",
+      "error": null,
+      "file": "worker_76.json"
+    },
+    {
+      "role": "worker_98",
+      "error": null,
+      "file": "worker_98.json"
+    },
+    {
+      "role": "worker_97",
+      "error": null,
+      "file": "worker_97.json"
+    },
+    {
+      "role": "worker_74",
+      "error": null,
+      "file": "worker_74.json"
+    },
+    {
+      "role": "worker_78",
+      "error": null,
+      "file": "worker_78.json"
+    },
+    {
+      "role": "worker_83",
+      "error": null,
+      "file": "worker_83.json"
+    },
+    {
+      "role": "worker_72",
+      "error": null,
+      "file": "worker_72.json"
+    },
+    {
+      "role": "worker_71",
+      "error": null,
+      "file": "worker_71.json"
+    },
+    {
+      "role": "worker_84",
+      "error": null,
+      "file": "worker_84.json"
+    },
+    {
+      "role": "worker_95",
+      "error": null,
+      "file": "worker_95.json"
+    },
+    {
+      "role": "worker_99",
+      "error": null,
+      "file": "worker_99.json"
+    },
+    {
+      "role": "worker_82",
+      "error": null,
+      "file": "worker_82.json"
+    },
+    {
+      "role": "worker_81",
+      "error": null,
+      "file": "worker_81.json"
+    },
+    {
+      "role": "worker_88",
+      "error": null,
+      "file": "worker_88.json"
+    },
+    {
+      "role": "worker_85",
+      "error": null,
+      "file": "worker_85.json"
+    },
+    {
+      "role": "worker_92",
+      "error": null,
+      "file": "worker_92.json"
+    },
+    {
+      "role": "worker_96",
+      "error": null,
+      "file": "worker_96.json"
+    },
+    {
+      "role": "worker_87",
+      "error": null,
+      "file": "worker_87.json"
+    },
+    {
+      "role": "worker_86",
+      "error": null,
+      "file": "worker_86.json"
+    },
+    {
+      "role": "worker_91",
+      "error": null,
+      "file": "worker_91.json"
+    },
+    {
+      "role": "worker_93",
+      "error": null,
+      "file": "worker_93.json"
+    },
+    {
+      "role": "worker_94",
+      "error": null,
+      "file": "worker_94.json"
+    },
+    {
+      "role": "worker_90",
+      "error": null,
+      "file": "worker_90.json"
+    },
+    {
+      "role": "A",
+      "error": null,
+      "file": "A.json"
+    },
+    {
+      "role": "P",
+      "error": null,
+      "file": "P.json"
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "role_pids": [
+    3884,
+    12132,
+    14556,
+    4424,
+    22240,
+    4016,
+    18720,
+    18028,
+    20884,
+    10344,
+    19944,
+    20476,
+    12356,
+    13528,
+    22896,
+    17620,
+    11340,
+    10700,
+    17144,
+    11392,
+    5860,
+    12992,
+    7364,
+    6776,
+    4992,
+    8972,
+    20328,
+    10644,
+    6064,
+    15020,
+    2244,
+    19072,
+    5912,
+    16704,
+    22320,
+    19476,
+    20444,
+    7004,
+    22328,
+    4844,
+    4732,
+    12572,
+    22824,
+    7920,
+    18820,
+    15356,
+    21568,
+    12796,
+    2248,
+    6896,
+    11124,
+    3872,
+    7420,
+    22564,
+    1708,
+    14832,
+    21172,
+    7984,
+    6916,
+    7704,
+    10312,
+    17656,
+    14252,
+    23316,
+    12952,
+    23548,
+    23288,
+    12452,
+    15012,
+    17304,
+    6052,
+    4456,
+    4344,
+    15908,
+    14024,
+    22680,
+    3308,
+    15784,
+    22608,
+    488,
+    8004,
+    2556,
+    21952,
+    14916,
+    9668,
+    4088,
+    8976,
+    22108,
+    22848,
+    11044,
+    4388,
+    9672,
+    5304,
+    8436,
+    19052,
+    21680,
+    21728,
+    14332,
+    15276,
+    13672,
+    10600,
+    6540
+  ],
+  "terminated": [],
+  "source_events": [
+    {
+      "round": 0,
+      "ns": 2306854604800,
+      "anchor_record_hash": "f2d0a27377bd661558e9cb5a2c84d6a0afb31aaf897c434b6981e966a8a7c1f3"
+    },
+    {
+      "round": 1,
+      "ns": 2317008659700,
+      "anchor_record_hash": "a2e0024ebbf68687ea5543fc4cf6f851642ca512c6f52e9e67ebace4a5ffeedb"
+    },
+    {
+      "round": 2,
+      "ns": 2327082368900,
+      "anchor_record_hash": "8a71aab28bb58db2a4e5ad1e7c87f2b2852771d1558b1373a5c011b7970fd867"
+    },
+    {
+      "round": 3,
+      "ns": 2337201005600,
+      "anchor_record_hash": "1f7f0ea7280436b6c762f827bfa6bd4742e16ef63861953c8db81871db825c5d"
+    },
+    {
+      "round": 4,
+      "ns": 2347382950700,
+      "anchor_record_hash": "dacbc1ce0708d15d1e092c096abe7d691ac752afb657dbb7b3057da2bbd1e1b8"
+    },
+    {
+      "round": 5,
+      "ns": 2357462009700,
+      "anchor_record_hash": "0d8abce518519eef2166a56bae86db40b43b157f58f8b997eca6a424c8598dfb"
+    }
+  ],
+  "key_initialization_seconds": 0.0934224,
+  "full_session_seconds": 108.4449474,
+  "started_ns": 2250203265800,
+  "finished_ns": 2358648213200,
+  "key_end_ns": 2250296688200,
+  "gate_open_ns": 2297226214800,
+  "readiness": [
+    {
+      "role": "worker_0",
+      "pid": 3884,
+      "ready_ns": 2250779399800
+    },
+    {
+      "role": "worker_1",
+      "pid": 12132,
+      "ready_ns": 2251231355500
+    },
+    {
+      "role": "worker_2",
+      "pid": 14556,
+      "ready_ns": 2251689314700
+    },
+    {
+      "role": "worker_3",
+      "pid": 4424,
+      "ready_ns": 2252144893900
+    },
+    {
+      "role": "worker_4",
+      "pid": 22240,
+      "ready_ns": 2252589249700
+    },
+    {
+      "role": "worker_5",
+      "pid": 4016,
+      "ready_ns": 2253040490500
+    },
+    {
+      "role": "worker_6",
+      "pid": 18720,
+      "ready_ns": 2253493657500
+    },
+    {
+      "role": "worker_7",
+      "pid": 18028,
+      "ready_ns": 2253949049600
+    },
+    {
+      "role": "worker_8",
+      "pid": 20884,
+      "ready_ns": 2254403254800
+    },
+    {
+      "role": "worker_9",
+      "pid": 10344,
+      "ready_ns": 2254851747800
+    },
+    {
+      "role": "worker_10",
+      "pid": 19944,
+      "ready_ns": 2255307509500
+    },
+    {
+      "role": "worker_11",
+      "pid": 20476,
+      "ready_ns": 2255761507200
+    },
+    {
+      "role": "worker_12",
+      "pid": 12356,
+      "ready_ns": 2256216963900
+    },
+    {
+      "role": "worker_13",
+      "pid": 13528,
+      "ready_ns": 2256665301000
+    },
+    {
+      "role": "worker_14",
+      "pid": 22896,
+      "ready_ns": 2257110847700
+    },
+    {
+      "role": "worker_15",
+      "pid": 17620,
+      "ready_ns": 2257560086900
+    },
+    {
+      "role": "worker_16",
+      "pid": 11340,
+      "ready_ns": 2258011991100
+    },
+    {
+      "role": "worker_17",
+      "pid": 10700,
+      "ready_ns": 2258454337800
+    },
+    {
+      "role": "worker_18",
+      "pid": 17144,
+      "ready_ns": 2258905934300
+    },
+    {
+      "role": "worker_19",
+      "pid": 11392,
+      "ready_ns": 2259352375300
+    },
+    {
+      "role": "worker_20",
+      "pid": 5860,
+      "ready_ns": 2259799134200
+    },
+    {
+      "role": "worker_21",
+      "pid": 12992,
+      "ready_ns": 2260244282400
+    },
+    {
+      "role": "worker_22",
+      "pid": 7364,
+      "ready_ns": 2260690985100
+    },
+    {
+      "role": "worker_23",
+      "pid": 6776,
+      "ready_ns": 2261134970400
+    },
+    {
+      "role": "worker_24",
+      "pid": 4992,
+      "ready_ns": 2261579105500
+    },
+    {
+      "role": "worker_25",
+      "pid": 8972,
+      "ready_ns": 2262030140800
+    },
+    {
+      "role": "worker_26",
+      "pid": 20328,
+      "ready_ns": 2262470538300
+    },
+    {
+      "role": "worker_27",
+      "pid": 10644,
+      "ready_ns": 2262913424800
+    },
+    {
+      "role": "worker_28",
+      "pid": 6064,
+      "ready_ns": 2263357072300
+    },
+    {
+      "role": "worker_29",
+      "pid": 15020,
+      "ready_ns": 2263806497400
+    },
+    {
+      "role": "worker_30",
+      "pid": 2244,
+      "ready_ns": 2264262181900
+    },
+    {
+      "role": "worker_31",
+      "pid": 19072,
+      "ready_ns": 2264709467200
+    },
+    {
+      "role": "worker_32",
+      "pid": 5912,
+      "ready_ns": 2265153340100
+    },
+    {
+      "role": "worker_33",
+      "pid": 16704,
+      "ready_ns": 2265598121700
+    },
+    {
+      "role": "worker_34",
+      "pid": 22320,
+      "ready_ns": 2266046446900
+    },
+    {
+      "role": "worker_35",
+      "pid": 19476,
+      "ready_ns": 2266500807200
+    },
+    {
+      "role": "worker_36",
+      "pid": 20444,
+      "ready_ns": 2266941069700
+    },
+    {
+      "role": "worker_37",
+      "pid": 7004,
+      "ready_ns": 2267391231000
+    },
+    {
+      "role": "worker_38",
+      "pid": 22328,
+      "ready_ns": 2267842436800
+    },
+    {
+      "role": "worker_39",
+      "pid": 4844,
+      "ready_ns": 2268292608400
+    },
+    {
+      "role": "worker_40",
+      "pid": 4732,
+      "ready_ns": 2268736680500
+    },
+    {
+      "role": "worker_41",
+      "pid": 12572,
+      "ready_ns": 2269186670100
+    },
+    {
+      "role": "worker_42",
+      "pid": 22824,
+      "ready_ns": 2269640628300
+    },
+    {
+      "role": "worker_43",
+      "pid": 7920,
+      "ready_ns": 2270095724900
+    },
+    {
+      "role": "worker_44",
+      "pid": 18820,
+      "ready_ns": 2270536051500
+    },
+    {
+      "role": "worker_45",
+      "pid": 15356,
+      "ready_ns": 2270981537100
+    },
+    {
+      "role": "worker_46",
+      "pid": 21568,
+      "ready_ns": 2271431344500
+    },
+    {
+      "role": "worker_47",
+      "pid": 12796,
+      "ready_ns": 2271880210500
+    },
+    {
+      "role": "worker_48",
+      "pid": 2248,
+      "ready_ns": 2272326039300
+    },
+    {
+      "role": "worker_49",
+      "pid": 6896,
+      "ready_ns": 2272768157500
+    },
+    {
+      "role": "worker_50",
+      "pid": 11124,
+      "ready_ns": 2273209127600
+    },
+    {
+      "role": "worker_51",
+      "pid": 3872,
+      "ready_ns": 2273648678100
+    },
+    {
+      "role": "worker_52",
+      "pid": 7420,
+      "ready_ns": 2274103155500
+    },
+    {
+      "role": "worker_53",
+      "pid": 22564,
+      "ready_ns": 2274545627800
+    },
+    {
+      "role": "worker_54",
+      "pid": 1708,
+      "ready_ns": 2274990967300
+    },
+    {
+      "role": "worker_55",
+      "pid": 14832,
+      "ready_ns": 2275433604500
+    },
+    {
+      "role": "worker_56",
+      "pid": 21172,
+      "ready_ns": 2275874089300
+    },
+    {
+      "role": "worker_57",
+      "pid": 7984,
+      "ready_ns": 2276324164100
+    },
+    {
+      "role": "worker_58",
+      "pid": 6916,
+      "ready_ns": 2276776350900
+    },
+    {
+      "role": "worker_59",
+      "pid": 7704,
+      "ready_ns": 2277245824800
+    },
+    {
+      "role": "worker_60",
+      "pid": 10312,
+      "ready_ns": 2277712154300
+    },
+    {
+      "role": "worker_61",
+      "pid": 17656,
+      "ready_ns": 2278172977000
+    },
+    {
+      "role": "worker_62",
+      "pid": 14252,
+      "ready_ns": 2278633056800
+    },
+    {
+      "role": "worker_63",
+      "pid": 23316,
+      "ready_ns": 2279095728400
+    },
+    {
+      "role": "worker_64",
+      "pid": 12952,
+      "ready_ns": 2279557780900
+    },
+    {
+      "role": "worker_65",
+      "pid": 23548,
+      "ready_ns": 2280037503300
+    },
+    {
+      "role": "worker_66",
+      "pid": 23288,
+      "ready_ns": 2280507032000
+    },
+    {
+      "role": "worker_67",
+      "pid": 12452,
+      "ready_ns": 2281006749500
+    },
+    {
+      "role": "worker_68",
+      "pid": 15012,
+      "ready_ns": 2281516743800
+    },
+    {
+      "role": "worker_69",
+      "pid": 17304,
+      "ready_ns": 2282025985500
+    },
+    {
+      "role": "worker_70",
+      "pid": 6052,
+      "ready_ns": 2282490138900
+    },
+    {
+      "role": "worker_71",
+      "pid": 4456,
+      "ready_ns": 2282988665200
+    },
+    {
+      "role": "worker_72",
+      "pid": 4344,
+      "ready_ns": 2283450831900
+    },
+    {
+      "role": "worker_73",
+      "pid": 15908,
+      "ready_ns": 2283917646400
+    },
+    {
+      "role": "worker_74",
+      "pid": 14024,
+      "ready_ns": 2284390481600
+    },
+    {
+      "role": "worker_75",
+      "pid": 22680,
+      "ready_ns": 2284883885600
+    },
+    {
+      "role": "worker_76",
+      "pid": 3308,
+      "ready_ns": 2285350242800
+    },
+    {
+      "role": "worker_77",
+      "pid": 15784,
+      "ready_ns": 2285830936000
+    },
+    {
+      "role": "worker_78",
+      "pid": 22608,
+      "ready_ns": 2286298799000
+    },
+    {
+      "role": "worker_79",
+      "pid": 488,
+      "ready_ns": 2286770159100
+    },
+    {
+      "role": "worker_80",
+      "pid": 8004,
+      "ready_ns": 2287252199400
+    },
+    {
+      "role": "worker_81",
+      "pid": 2556,
+      "ready_ns": 2287720986000
+    },
+    {
+      "role": "worker_82",
+      "pid": 21952,
+      "ready_ns": 2288222633800
+    },
+    {
+      "role": "worker_83",
+      "pid": 14916,
+      "ready_ns": 2288714056200
+    },
+    {
+      "role": "worker_84",
+      "pid": 9668,
+      "ready_ns": 2289172391800
+    },
+    {
+      "role": "worker_85",
+      "pid": 4088,
+      "ready_ns": 2289630225900
+    },
+    {
+      "role": "worker_86",
+      "pid": 8976,
+      "ready_ns": 2290083530500
+    },
+    {
+      "role": "worker_87",
+      "pid": 22108,
+      "ready_ns": 2290542986000
+    },
+    {
+      "role": "worker_88",
+      "pid": 22848,
+      "ready_ns": 2291013114100
+    },
+    {
+      "role": "worker_89",
+      "pid": 11044,
+      "ready_ns": 2291487106100
+    },
+    {
+      "role": "worker_90",
+      "pid": 4388,
+      "ready_ns": 2291969433900
+    },
+    {
+      "role": "worker_91",
+      "pid": 9672,
+      "ready_ns": 2292451762500
+    },
+    {
+      "role": "worker_92",
+      "pid": 5304,
+      "ready_ns": 2292934504600
+    },
+    {
+      "role": "worker_93",
+      "pid": 8436,
+      "ready_ns": 2293430031000
+    },
+    {
+      "role": "worker_94",
+      "pid": 19052,
+      "ready_ns": 2293918290600
+    },
+    {
+      "role": "worker_95",
+      "pid": 21680,
+      "ready_ns": 2294395582100
+    },
+    {
+      "role": "worker_96",
+      "pid": 21728,
+      "ready_ns": 2294862425600
+    },
+    {
+      "role": "worker_97",
+      "pid": 14332,
+      "ready_ns": 2295338562000
+    },
+    {
+      "role": "worker_98",
+      "pid": 15276,
+      "ready_ns": 2295798890900
+    },
+    {
+      "role": "worker_99",
+      "pid": 13672,
+      "ready_ns": 2296264884900
+    },
+    {
+      "role": "P",
+      "pid": 10600,
+      "ready_ns": 2296753732300
+    },
+    {
+      "role": "A",
+      "pid": 6540,
+      "ready_ns": 2297219100800
+    }
+  ],
+  "startup_ready_seconds": 47.022949,
+  "failure": null,
+  "failure_resources": null,
+  "memory_sampling_errors": [],
+  "sampled_tree_peak_bytes": 3504877568,
+  "sampled_tree_private_peak_bytes": 2310934528,
+  "remaining_role_pids": [],
+  "memory_scope": "250ms simultaneous current WorkingSet and PrivateUsage of controller plus explicit N+2 roles; separate system commit and physical counters; shared resident pages may be counted repeatedly"
+}

@@ -1,0 +1,431 @@
+{
+  "suite": "VIRA-R5-P256-FISCHLIN-S0-r16-b8-t16-s64-v1",
+  "scale_sessions": [
+    {
+      "id": "n100_A-History_r0",
+      "path": "n100_A-History_r0",
+      "n": 100,
+      "method": "A-History",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 109.7951604,
+      "online_wall_seconds": 61.696041,
+      "local_framed_send_bytes": 46867308,
+      "sampled_tree_peak_bytes": 3557707776,
+      "sampled_tree_private_peak_bytes": 2301915136,
+      "report_verification_seconds": 43.3263566,
+      "independent_checks": 706,
+      "first_freeze_ns": 2068019724700,
+      "state_update_ns": [
+        2078281555200,
+        2088520181800,
+        2098583139900,
+        2108765162900,
+        2118997144100,
+        2129715765700
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          369,
+          369,
+          370,
+          369,
+          369
+        ],
+        "workers": [
+          7673976,
+          7673858,
+          7673982,
+          7674074,
+          7673774,
+          7673866
+        ]
+      },
+      "prefix_online_seconds": [
+        10.2618305,
+        20.5004571,
+        30.5634152,
+        40.7454382,
+        50.9774194,
+        61.696041
+      ],
+      "prefix_socket_send_bytes": [
+        7811261,
+        15622414,
+        23433691,
+        31245061,
+        39056130,
+        46867291
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "a34d7b5af7086bc1e57e8019bf6103107ededf7a82372ed9b90cb9fbf990bb15",
+      "memory_samples": 429,
+      "min_available_bytes": 8109596672
+    },
+    {
+      "id": "n100_A-History_r1",
+      "path": "n100_A-History_r1",
+      "n": 100,
+      "method": "A-History",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 107.8869857,
+      "online_wall_seconds": 61.4947682,
+      "local_framed_send_bytes": 46865555,
+      "sampled_tree_peak_bytes": 3561848832,
+      "sampled_tree_private_peak_bytes": 2306932736,
+      "report_verification_seconds": 50.1343808,
+      "independent_checks": 706,
+      "first_freeze_ns": 2182358766500,
+      "state_update_ns": [
+        2192496037200,
+        2202610838300,
+        2212737055100,
+        2222989403300,
+        2233117968800,
+        2243853534700
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          369,
+          370,
+          369,
+          370,
+          367
+        ],
+        "workers": [
+          7673576,
+          7673746,
+          7673728,
+          7673588,
+          7673698,
+          7673442
+        ]
+      },
+      "prefix_online_seconds": [
+        10.1372707,
+        20.2520718,
+        30.3782886,
+        40.6306368,
+        50.7592023,
+        61.4947682
+      ],
+      "prefix_socket_send_bytes": [
+        7810861,
+        15621902,
+        23432926,
+        31243809,
+        39054803,
+        46865538
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "4d3721974680ec566782e61426a6f22aac107c9cecc62a25a0314bf5ba86f015",
+      "memory_samples": 421,
+      "min_available_bytes": 8137244672
+    },
+    {
+      "id": "n100_A-History_r2",
+      "path": "n100_A-History_r2",
+      "n": 100,
+      "method": "A-History",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 108.4449474,
+      "online_wall_seconds": 61.092666,
+      "local_framed_send_bytes": 46867718,
+      "sampled_tree_peak_bytes": 3504877568,
+      "sampled_tree_private_peak_bytes": 2310934528,
+      "report_verification_seconds": 46.0660545,
+      "independent_checks": 706,
+      "first_freeze_ns": 2297270843100,
+      "state_update_ns": [
+        2307336849600,
+        2317460199000,
+        2327535404600,
+        2337659630500,
+        2347839169900,
+        2358363509100
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          370,
+          370,
+          369,
+          368,
+          369
+        ],
+        "workers": [
+          7673980,
+          7673944,
+          7673930,
+          7674012,
+          7674070,
+          7674004
+        ]
+      },
+      "prefix_online_seconds": [
+        10.0660065,
+        20.1893559,
+        30.2645615,
+        40.3887874,
+        50.5683268,
+        61.092666
+      ],
+      "prefix_socket_send_bytes": [
+        7811265,
+        15622505,
+        23433731,
+        31245038,
+        39056402,
+        46867701
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "4df4b389498879b245972cb50281a32eb0d0bdf095cd04bc79b7e885771b881b",
+      "memory_samples": 415,
+      "min_available_bytes": 8139141120
+    },
+    {
+      "id": "n100_B-Equal_r0",
+      "path": "n100_B-Equal_r0",
+      "n": 100,
+      "method": "A-Equal",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 108.6158253,
+      "online_wall_seconds": 62.5710216,
+      "local_framed_send_bytes": 46866789,
+      "sampled_tree_peak_bytes": 3563098112,
+      "sampled_tree_private_peak_bytes": 2313633792,
+      "report_verification_seconds": 46.764682,
+      "independent_checks": 706,
+      "first_freeze_ns": 2410439545900,
+      "state_update_ns": [
+        2420502005300,
+        2430584188500,
+        2441085883700,
+        2451518873200,
+        2461930206500,
+        2473010567500
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          357,
+          359,
+          359,
+          359,
+          359
+        ],
+        "workers": [
+          7673712,
+          7673946,
+          7673922,
+          7673850,
+          7673756,
+          7673878
+        ]
+      },
+      "prefix_online_seconds": [
+        10.0624594,
+        20.1446426,
+        30.6463378,
+        41.0793273,
+        51.4906606,
+        62.5710216
+      ],
+      "prefix_socket_send_bytes": [
+        7810997,
+        15622226,
+        23433433,
+        31244568,
+        39055609,
+        46866772
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "fe575e19b0293d92ecc14038f1de26f1fb261aba926bf38dca5cf18ff13e3634",
+      "memory_samples": 423,
+      "min_available_bytes": 7433428992
+    },
+    {
+      "id": "n100_B-Equal_r1",
+      "path": "n100_B-Equal_r1",
+      "n": 100,
+      "method": "A-Equal",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 107.22996,
+      "online_wall_seconds": 61.0968912,
+      "local_framed_send_bytes": 46868397,
+      "sampled_tree_peak_bytes": 3564146688,
+      "sampled_tree_private_peak_bytes": 2305032192,
+      "report_verification_seconds": 47.007853600000004,
+      "independent_checks": 706,
+      "first_freeze_ns": 2525362806700,
+      "state_update_ns": [
+        2535433353900,
+        2545495944500,
+        2555618288200,
+        2565694464400,
+        2575814002300,
+        2586459697900
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          357,
+          359,
+          359,
+          359,
+          359
+        ],
+        "workers": [
+          7674182,
+          7674222,
+          7673944,
+          7674148,
+          7674240,
+          7673936
+        ]
+      },
+      "prefix_online_seconds": [
+        10.0705472,
+        20.1331378,
+        30.2554815,
+        40.3316577,
+        50.4511956,
+        61.0968912
+      ],
+      "prefix_socket_send_bytes": [
+        7811467,
+        15622972,
+        23434201,
+        31245634,
+        39057159,
+        46868380
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "b62562036aac1fd5cfa2347d451ccf3584cdf909a82c3d9d280daec2eb7a67b2",
+      "memory_samples": 418,
+      "min_available_bytes": 7930396672
+    },
+    {
+      "id": "n100_B-Equal_r2",
+      "path": "n100_B-Equal_r2",
+      "n": 100,
+      "method": "A-Equal",
+      "completed_rounds": 6,
+      "accepted": 600,
+      "audits": 12,
+      "full_session_seconds": 107.0258908,
+      "online_wall_seconds": 60.994271,
+      "local_framed_send_bytes": 46865659,
+      "sampled_tree_peak_bytes": 3567124480,
+      "sampled_tree_private_peak_bytes": 2311495680,
+      "report_verification_seconds": 47.0106265,
+      "independent_checks": 706,
+      "first_freeze_ns": 2638594102500,
+      "state_update_ns": [
+        2648551476400,
+        2658612976100,
+        2668771598300,
+        2678891047400,
+        2689139325600,
+        2699588373500
+      ],
+      "round_send_bytes": {
+        "P": [
+          136926,
+          136926,
+          136926,
+          136926,
+          136926,
+          136926
+        ],
+        "A": [
+          359,
+          357,
+          359,
+          359,
+          359,
+          359
+        ],
+        "workers": [
+          7673610,
+          7673568,
+          7673792,
+          7673716,
+          7673776,
+          7673472
+        ]
+      },
+      "prefix_online_seconds": [
+        9.9573739,
+        20.0188736,
+        30.1774958,
+        40.2969449,
+        50.5452231,
+        60.994271
+      ],
+      "prefix_socket_send_bytes": [
+        7810895,
+        15621746,
+        23432823,
+        31243824,
+        39054885,
+        46865642
+      ],
+      "shutdown_send_bytes": 17,
+      "role_logs_digest": "5c05bceccb824e77972faa12dcd846b886afece0fcd939f144dd000627dba2c6",
+      "memory_samples": 418,
+      "min_available_bytes": 7994777600
+    }
+  ]
+}

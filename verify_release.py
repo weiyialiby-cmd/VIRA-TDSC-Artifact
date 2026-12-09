@@ -27,7 +27,7 @@ MAX_ARCHIVE_MEMBERS = 2500
 LOCAL_ROOTS = {".git", ".venv", "local-data", "outputs", "runs"}
 TEXT_SUFFIXES = {".py", ".md", ".txt", ".tex", ".csv", ".tsv", ".json", ".jsonl", ".sha256",
                  ".toml", ".yaml", ".yml", ".cff", ".cfg", ".ini"}
-TEXT_FILENAMES = {".gitignore", ".gitattributes", "LICENSE", "SHA256SUMS"}
+TEXT_FILENAMES = {".gitignore", ".gitattributes", "LICENSE", "SHA256SUMS", "SESSION_SHA256SUMS"}
 EXCLUDED_NAME = re.compile(
     r"(?:^|[._-])(?:__pycache__|pycache|\.pytest_cache|draft|scratch|review_report|peer_review|"
     r"reviewer_report|pre_review|notes|secrets?)(?:$|[._-])|审稿|评审|草稿|复审|审查报告",

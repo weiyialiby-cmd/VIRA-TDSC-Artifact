@@ -1,0 +1,14 @@
+{
+  "n": 100,
+  "method": "A-Equal",
+  "completed_rounds": 6,
+  "accepted": 600,
+  "audits": 12,
+  "full_session_seconds": 107.22996,
+  "online_wall_seconds": 61.0968912,
+  "local_framed_send_bytes": 46868397,
+  "sampled_tree_peak_bytes": 3564146688,
+  "sampled_tree_private_peak_bytes": 2305032192,
+  "report_verification_seconds": 47.007853600000004,
+  "independent_checks": 706
+}

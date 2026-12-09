@@ -1,0 +1,14 @@
+{
+  "n": 100,
+  "method": "A-History",
+  "completed_rounds": 6,
+  "accepted": 600,
+  "audits": 12,
+  "full_session_seconds": 108.4449474,
+  "online_wall_seconds": 61.092666,
+  "local_framed_send_bytes": 46867718,
+  "sampled_tree_peak_bytes": 3504877568,
+  "sampled_tree_private_peak_bytes": 2310934528,
+  "report_verification_seconds": 46.0660545,
+  "independent_checks": 706
+}

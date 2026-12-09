@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-09T19:55:29+08:00",
+  "pid": 22096,
+  "parent_pid": 22020,
+  "python": "3.12.14",
+  "cryptography": "50.0.2",
+  "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+  "r5_openssl": "OpenSSL 3.5.8 25 Aug 2026",
+  "cryptography_openssl": "OpenSSL 4.0.3 29 Sep 2026",
+  "processor": "AMD Ryzen 7 5800H with Radeon Graphics",
+  "logical_cpus": 16,
+  "os": "Windows-11-10.0.26300-SP0",
+  "memory": {
+    "physical_total_bytes": 14894297088,
+    "physical_available_bytes": 10704818176,
+    "commit_total_bytes": 8469999616,
+    "commit_limit_bytes": 27779198976,
+    "commit_peak_bytes": 13013237760,
+    "process_count": 244,
+    "handle_count": 118723,
+    "thread_count": 4094
+  },
+  "disk_free_bytes": 81870012416,
+  "suite": "VIRA-R5-P256-FISCHLIN-S0-r16-b8-t16-s64-v1",
+  "verifier_threads": 4,
+  "core": {
+    "files": 34,
+    "compared_with_artifact": true,
+    "manifest_sha256": "a511c534df43c51d2179b746157227e81addc71c26119c3f39436f06650ba0e1"
+  },
+  "resource_limits": {
+    "minimum_available_physical_bytes": 1073741824,
+    "minimum_commit_headroom_bytes": 3221225472,
+    "next_role_reservation_bytes": 67108864,
+    "maximum_tree_private_bytes": 5368709120,
+    "maximum_tree_working_set_bytes": 6442450944
+  },
+  "sample_period_ms": 250,
+  "timeout_seconds": 900,
+  "controller_sha256": {
+    "run_n100_scale.py": "ae8d3bb098d120b13ed0e1f84969b9b50190457640a49df3e2a3de81f4e5011d",
+    "n100_controller.py": "eebcbcf5827b8ab20693ad77c8597dcab41d81f05d3fde92d636beb197209fed",
+    "n100_evidence.py": "57ff06c60c33f8a493ffa0884ee9520a93f0047a32880c95d4a08117bda3b7ba"
+  }
+}

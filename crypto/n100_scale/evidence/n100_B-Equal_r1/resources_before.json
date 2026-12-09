@@ -1,0 +1,26 @@
+{
+  "ns": 2479512567400,
+  "system": {
+    "physical_total_bytes": 14894297088,
+    "physical_available_bytes": 9823424512,
+    "commit_total_bytes": 8446492672,
+    "commit_limit_bytes": 27779198976,
+    "commit_peak_bytes": 13013237760,
+    "process_count": 241,
+    "handle_count": 113418,
+    "thread_count": 3684
+  },
+  "processes": [
+    {
+      "pid": 22096,
+      "available": true,
+      "is_running": true,
+      "exit_code": 259,
+      "working_set_bytes": 57393152,
+      "private_usage_bytes": 39665664,
+      "handle_count": 232
+    }
+  ],
+  "tree_working_set_bytes": 57393152,
+  "tree_private_usage_bytes": 39665664
+}

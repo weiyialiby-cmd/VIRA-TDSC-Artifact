@@ -1,0 +1,2833 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "role_completion",
+      "passed": true
+    },
+    {
+      "check": "no_role_errors",
+      "passed": true
+    },
+    {
+      "check": "complete_rounds",
+      "passed": true
+    },
+    {
+      "check": "P_public_key_only",
+      "passed": true
+    },
+    {
+      "check": "A_secret_key",
+      "passed": true
+    },
+    {
+      "check": "P_no_fixture_or_evaluator",
+      "passed": true
+    },
+    {
+      "check": "round0:state_read",
+      "passed": true
+    },
+    {
+      "check": "round0:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round0:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round0:released",
+      "passed": true
+    },
+    {
+      "check": "round0:numerator",
+      "passed": true
+    },
+    {
+      "check": "round0:denominator",
+      "passed": true
+    },
+    {
+      "check": "round0:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round0:after",
+      "passed": true
+    },
+    {
+      "check": "round0:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round0:bits",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round0:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round0:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round0:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round0:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round0:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round0:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round0:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "round1:state_read",
+      "passed": true
+    },
+    {
+      "check": "round1:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round1:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round1:released",
+      "passed": true
+    },
+    {
+      "check": "round1:numerator",
+      "passed": true
+    },
+    {
+      "check": "round1:denominator",
+      "passed": true
+    },
+    {
+      "check": "round1:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round1:after",
+      "passed": true
+    },
+    {
+      "check": "round1:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round1:bits",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round1:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round1:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round1:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round1:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round1:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round1:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round1:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "round2:state_read",
+      "passed": true
+    },
+    {
+      "check": "round2:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round2:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round2:released",
+      "passed": true
+    },
+    {
+      "check": "round2:numerator",
+      "passed": true
+    },
+    {
+      "check": "round2:denominator",
+      "passed": true
+    },
+    {
+      "check": "round2:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round2:after",
+      "passed": true
+    },
+    {
+      "check": "round2:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round2:bits",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round2:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round2:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round2:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round2:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round2:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round2:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round2:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "round3:state_read",
+      "passed": true
+    },
+    {
+      "check": "round3:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round3:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round3:released",
+      "passed": true
+    },
+    {
+      "check": "round3:numerator",
+      "passed": true
+    },
+    {
+      "check": "round3:denominator",
+      "passed": true
+    },
+    {
+      "check": "round3:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round3:after",
+      "passed": true
+    },
+    {
+      "check": "round3:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round3:bits",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round3:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round3:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round3:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round3:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round3:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round3:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round3:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "round4:state_read",
+      "passed": true
+    },
+    {
+      "check": "round4:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round4:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round4:released",
+      "passed": true
+    },
+    {
+      "check": "round4:numerator",
+      "passed": true
+    },
+    {
+      "check": "round4:denominator",
+      "passed": true
+    },
+    {
+      "check": "round4:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round4:after",
+      "passed": true
+    },
+    {
+      "check": "round4:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round4:bits",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round4:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round4:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round4:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round4:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round4:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round4:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round4:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "round5:state_read",
+      "passed": true
+    },
+    {
+      "check": "round5:accepted_and_rejected",
+      "passed": true
+    },
+    {
+      "check": "round5:frozen_coefficients",
+      "passed": true
+    },
+    {
+      "check": "round5:released",
+      "passed": true
+    },
+    {
+      "check": "round5:numerator",
+      "passed": true
+    },
+    {
+      "check": "round5:denominator",
+      "passed": true
+    },
+    {
+      "check": "round5:aggregate",
+      "passed": true
+    },
+    {
+      "check": "round5:after",
+      "passed": true
+    },
+    {
+      "check": "round5:counts_after",
+      "passed": true
+    },
+    {
+      "check": "round5:bits",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_0",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_1",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_2",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_3",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_4",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_5",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_6",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_7",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_8",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_9",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_10",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_11",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_12",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_13",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_14",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_15",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_16",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_17",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_18",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_19",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_20",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_21",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_22",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_23",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_24",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_25",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_26",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_27",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_28",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_29",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_30",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_31",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_32",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_33",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_34",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_35",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_36",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_37",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_38",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_39",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_40",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_41",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_42",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_43",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_44",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_45",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_46",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_47",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_48",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_49",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_50",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_51",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_52",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_53",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_54",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_55",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_56",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_57",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_58",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_59",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_60",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_61",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_62",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_63",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_64",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_65",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_66",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_67",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_68",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_69",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_70",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_71",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_72",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_73",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_74",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_75",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_76",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_77",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_78",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_79",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_80",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_81",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_82",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_83",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_84",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_85",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_86",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_87",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_88",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_89",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_90",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_91",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_92",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_93",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_94",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_95",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_96",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_97",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_98",
+      "passed": true
+    },
+    {
+      "check": "round5:freeze_before_report_99",
+      "passed": true
+    },
+    {
+      "check": "round5:native_audit_selection",
+      "passed": true
+    },
+    {
+      "check": "round5:receipt_before_publication",
+      "passed": true
+    },
+    {
+      "check": "round5:locked_source_and_weights",
+      "passed": true
+    },
+    {
+      "check": "round5:publication_before_audit_update",
+      "passed": true
+    },
+    {
+      "check": "round5:A_plaintext_same_locked_logical_reports",
+      "passed": true
+    },
+    {
+      "check": "round5:P_no_plaintext_receipt",
+      "passed": true
+    },
+    {
+      "check": "A_only_protocol_requests",
+      "passed": true
+    },
+    {
+      "check": "independent_anchor_verification",
+      "passed": true
+    },
+    {
+      "check": "P_explicit_state_no_individual_values",
+      "passed": true
+    },
+    {
+      "check": "frame_byte_conservation",
+      "passed": true
+    }
+  ],
+  "local_framed_send_bytes": 46868397,
+  "offline_oracle_seconds": 1.101697200000217,
+  "full_session_seconds": 107.22996,
+  "key_initialization_seconds": 0.0395803
+}

@@ -1,0 +1,1044 @@
+{
+  "ns": 2699879207500,
+  "system": {
+    "physical_total_bytes": 14894297088,
+    "physical_available_bytes": 9928626176,
+    "commit_total_bytes": 8414568448,
+    "commit_limit_bytes": 27779198976,
+    "commit_peak_bytes": 13013237760,
+    "process_count": 238,
+    "handle_count": 112596,
+    "thread_count": 3640
+  },
+  "processes": [
+    {
+      "pid": 22096,
+      "available": true,
+      "is_running": true,
+      "exit_code": 259,
+      "working_set_bytes": 59412480,
+      "private_usage_bytes": 42999808,
+      "handle_count": 248
+    },
+    {
+      "pid": 20276,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6648,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22728,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19336,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 9716,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 16092,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22852,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5868,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 1800,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 15332,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 2572,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 2680,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6580,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 9992,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 13052,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 4072,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23016,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11796,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7436,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 13732,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 13516,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 1160,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 20492,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 20688,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 2488,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11284,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 12168,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19944,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 504,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23316,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21916,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21752,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21896,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6052,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 16620,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21952,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5232,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 14076,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 15092,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 17164,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 3656,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11984,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22624,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 12448,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5280,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 8920,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 2744,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 15212,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 500,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6552,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 12444,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5584,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 12612,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 9376,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5024,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19112,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21584,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23372,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 16448,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 16256,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11904,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 15428,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 20428,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11656,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6096,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 17892,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 9396,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7136,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19008,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22092,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 20932,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 18644,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11016,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 3156,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 15920,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19744,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22340,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 2292,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 20764,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21324,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22240,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22664,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 1824,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22836,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 11432,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 22224,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 4564,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7948,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23364,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7152,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 5684,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 9888,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 6892,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 8564,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 21960,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 8972,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23004,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 19916,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7132,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 7636,
+      "available": false,
+      "is_running": false,
+      "exit_code": null,
+      "working_set_bytes": null,
+      "private_usage_bytes": null,
+      "handle_count": null,
+      "winerror": 87
+    },
+    {
+      "pid": 23000,
+      "available": true,
+      "is_running": false,
+      "exit_code": 0,
+      "working_set_bytes": 32768,
+      "private_usage_bytes": 77824,
+      "handle_count": 0
+    },
+    {
+      "pid": 14372,
+      "available": true,
+      "is_running": false,
+      "exit_code": 0,
+      "working_set_bytes": 32768,
+      "private_usage_bytes": 77824,
+      "handle_count": 0
+    }
+  ],
+  "tree_working_set_bytes": 59478016,
+  "tree_private_usage_bytes": 43155456
+}
